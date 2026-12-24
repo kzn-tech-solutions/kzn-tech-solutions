@@ -1,0 +1,3 @@
+﻿User-agent: *
+Allow: /
+Sitemap: https://kzntechsolutions.co.za/sitemap.xml
