@@ -1,15 +1,19 @@
 ﻿:root {
-  --bg: #eae6dd;
-  --surface: #f4f1ea;
-  --surface-muted: #dfd9cd;
-  --ink: #172229;
-  --ink-muted: #4d5b63;
-  --accent: #0f5e56;
-  --accent-hover: #0a4640;
-  --accent-subtle: #167369;
-  --btn-text: #f4f1ea;
-  --border: #c7c0b3;
-  --border-strong: #172229;
+  --bg: #f8f7f4;
+  --surface: #ffffff;
+  --surface-muted: #efede7;
+  --fg: #18181b;
+  --fg-muted: #52525b;
+  --accent: #0f766e;
+  --accent-hover: #115e59;
+  --btn-fg: #ffffff;
+  --border: #d4d4d8;
+  --border-strong: #18181b;
+
+  --font-sans:
+    "Manrope", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --radius: 4px;
   --max: 1120px;
+
+  --t-fast: 150ms;
 }

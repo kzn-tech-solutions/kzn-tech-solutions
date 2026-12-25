@@ -1,15 +1,304 @@
 ﻿<!doctype html>
 <html lang="en-ZA">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Demo: quote-utility | KZN Tech Solutions</title>
-</head>
-<body>
-  <main>
-    <h1>quote-utility</h1>
-    <p>Placeholder demo page.</p>
-    <a href="../../index.html">Back to KZN Tech Solutions</a>
-  </main>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Estimate Tool | Interactive Quote Calculator (Demo)</title>
+    <meta
+      name="description"
+      content="Demo interactive estimate calculator built for South African service businesses. Built by KZN Tech Solutions."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="demo-bar">
+      <div class="container demo-bar-inner">
+        <span
+          >Demo Preview — Sample Data (Template 03: Interactive
+          Calculator)</span
+        >
+        <a href="../../index.html">&larr; Back to KZN Tech Solutions</a>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="4" y="2" width="16" height="20" rx="2" ry="2" />
+              <line x1="8" y1="6" x2="16" y2="6" />
+              <line x1="16" y1="14" x2="16" y2="18" />
+              <path
+                d="M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"
+              />
+            </svg>
+          </span>
+          <span>Estimate Tool</span>
+        </a>
+        <span class="header-meta">estimate.example</span>
+      </div>
+    </header>
+
+    <main id="top" class="section">
+      <div class="container">
+        <p class="eyebrow">03 &middot; Interactive Utility</p>
+        <h1>Build your estimate</h1>
+        <p class="lead">
+          Select add-ons, units, and labour hours to see an instant ballpark
+          figure before booking a formal quote.
+        </p>
+
+        <div class="calc-shell">
+          <div class="calc-grid">
+            <div class="calc-controls">
+              <div class="control-group">
+                <h2>Add-ons</h2>
+                <div class="check-list">
+                  <label class="check-item" for="addon-site">
+                    <span class="check-left">
+                      <input
+                        id="addon-site"
+                        type="checkbox"
+                        data-price="450"
+                        checked
+                      />
+                      <span>Site visit</span>
+                    </span>
+                    <span class="check-price">R450</span>
+                  </label>
+
+                  <label class="check-item" for="addon-priority">
+                    <span class="check-left">
+                      <input
+                        id="addon-priority"
+                        type="checkbox"
+                        data-price="600"
+                      />
+                      <span>Priority support</span>
+                    </span>
+                    <span class="check-price">R600</span>
+                  </label>
+
+                  <label class="check-item" for="addon-revisions">
+                    <span class="check-left">
+                      <input
+                        id="addon-revisions"
+                        type="checkbox"
+                        data-price="350"
+                      />
+                      <span>Extra revisions</span>
+                    </span>
+                    <span class="check-price">R350</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="slider-field">
+                  <div class="slider-head">
+                    <label for="units">Units</label>
+                    <span class="slider-value" id="units-val">4</span>
+                  </div>
+                  <input id="units" type="range" min="1" max="10" value="4" />
+                  <div class="slider-bounds">
+                    <span>1</span>
+                    <span>10</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <div class="slider-field">
+                  <div class="slider-head">
+                    <label for="hours">Hours</label>
+                    <span class="slider-value" id="hours-val">6</span>
+                  </div>
+                  <input id="hours" type="range" min="1" max="12" value="6" />
+                  <div class="slider-bounds">
+                    <span>1</span>
+                    <span>12</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <aside class="calc-summary" aria-live="polite">
+              <div>
+                <h2>Live summary</h2>
+                <ul class="summary-list">
+                  <li class="summary-row">
+                    <span>Base rate</span>
+                    <strong id="out-base">R1 200</strong>
+                  </li>
+                  <li class="summary-row">
+                    <span>Units</span>
+                    <strong id="out-units">R1 000</strong>
+                  </li>
+                  <li class="summary-row">
+                    <span>Labour</span>
+                    <strong id="out-labour">R2 100</strong>
+                  </li>
+                  <li class="summary-row">
+                    <span>Add-ons</span>
+                    <strong id="out-addons">R450</strong>
+                  </li>
+                </ul>
+
+                <div class="summary-total">
+                  <span class="total-label">Estimated total</span>
+                  <span class="total-amount" id="out-total">R4 750</span>
+                </div>
+              </div>
+
+              <div class="summary-actions">
+                <button type="button" class="btn" id="copy-estimate">
+                  Copy summary &rarr;
+                </button>
+                <p class="summary-note">
+                  No account required. Sends nothing in demo mode.
+                </p>
+              </div>
+            </aside>
+          </div>
+
+          <div class="calc-footer">
+            <span>Indicative pricing only.</span>
+            <button type="button" class="reset-btn" id="reset-btn">
+              Reset
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="status-box"
+          id="status-box"
+          role="status"
+          aria-live="polite"
+        ></div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year">2026</span> Estimate Tool (Demo Template)</p>
+        <p>
+          POPIA (s.18) &amp; ECT Act (s.43) footer placeholder only — not legal
+          advice.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const RATES = {
+        base: 1200,
+        perUnit: 250,
+        perHour: 350,
+      };
+
+      const DEFAULTS = {
+        units: 4,
+        hours: 6,
+        addons: {
+          "addon-site": true,
+          "addon-priority": false,
+          "addon-revisions": false,
+        },
+      };
+
+      const yearEl = document.getElementById("year");
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+      const unitsInput = document.getElementById("units");
+      const hoursInput = document.getElementById("hours");
+      const unitsVal = document.getElementById("units-val");
+      const hoursVal = document.getElementById("hours-val");
+
+      const outBase = document.getElementById("out-base");
+      const outUnits = document.getElementById("out-units");
+      const outLabour = document.getElementById("out-labour");
+      const outAddons = document.getElementById("out-addons");
+      const outTotal = document.getElementById("out-total");
+
+      const addonCheckboxes = Array.from(
+        document.querySelectorAll('input[type="checkbox"][data-price]'),
+      );
+      const resetBtn = document.getElementById("reset-btn");
+      const copyBtn = document.getElementById("copy-estimate");
+      const statusBox = document.getElementById("status-box");
+
+      const formatZAR = (amount) =>
+        "R" + amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+
+      const calculate = () => {
+        const units = Number(unitsInput.value);
+        const hours = Number(hoursInput.value);
+        const unitsCost = units * RATES.perUnit;
+        const labourCost = hours * RATES.perHour;
+        const addonsCost = addonCheckboxes.reduce(
+          (sum, box) => sum + (box.checked ? Number(box.dataset.price) : 0),
+          0,
+        );
+        const total = RATES.base + unitsCost + labourCost + addonsCost;
+
+        unitsVal.textContent = String(units);
+        hoursVal.textContent = String(hours);
+        outBase.textContent = formatZAR(RATES.base);
+        outUnits.textContent = formatZAR(unitsCost);
+        outLabour.textContent = formatZAR(labourCost);
+        outAddons.textContent = formatZAR(addonsCost);
+        outTotal.textContent = formatZAR(total);
+
+        return { units, hours, unitsCost, labourCost, addonsCost, total };
+      };
+
+      unitsInput.addEventListener("input", calculate);
+      hoursInput.addEventListener("input", calculate);
+      addonCheckboxes.forEach((box) =>
+        box.addEventListener("change", calculate),
+      );
+
+      resetBtn.addEventListener("click", () => {
+        unitsInput.value = String(DEFAULTS.units);
+        hoursInput.value = String(DEFAULTS.hours);
+        addonCheckboxes.forEach((box) => {
+          box.checked = Boolean(DEFAULTS.addons[box.id]);
+        });
+        statusBox.classList.remove("is-visible");
+        calculate();
+      });
+
+      copyBtn.addEventListener("click", async () => {
+        const summary = calculate();
+        const text = [
+          "Estimate summary (indicative only):",
+          `- Base rate: ${formatZAR(RATES.base)}`,
+          `- Units (${summary.units}): ${formatZAR(summary.unitsCost)}`,
+          `- Labour (${summary.hours} hrs): ${formatZAR(summary.labourCost)}`,
+          `- Add-ons: ${formatZAR(summary.addonsCost)}`,
+          `Estimated total: ${formatZAR(summary.total)}`,
+        ].join("\n");
+
+        try {
+          await navigator.clipboard.writeText(text);
+          statusBox.textContent = "Estimate summary copied to clipboard.";
+        } catch {
+          statusBox.textContent =
+            "Could not access clipboard automatically—copy the total from the summary panel.";
+        }
+        statusBox.classList.add("is-visible");
+      });
+
+      calculate();
+    </script>
+  </body>
 </html>

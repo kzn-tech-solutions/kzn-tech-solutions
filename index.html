@@ -15,6 +15,12 @@
     <meta property="og:type" content="website" />
     <meta property="og:title" content="KZN Tech Solutions" />
     <meta property="og:url" content="https://kzntechsolutions.co.za/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
     <link rel="icon" href="public/logo.ico" />
@@ -69,27 +75,64 @@
             <h1>Professional Websites. Built Properly. Designed to Last.</h1>
             <p class="lead">
               Direct web development, technical audits, and flat-fee repairs for
-              South African businesses. You keep ownership of your domain, email
-              setup, and site files.
+              South African businesses. You keep ownership of your domain, DNS,
+              email setup, Search Console verification, and site files—without
+              agency lock-in or fragile one-shot AI rebuilds.
             </p>
             <div class="actions">
               <a href="#contact" class="btn">Request a Quote</a>
-              <a href="#templates" class="btn btn-secondary"
-                >View 3 Templates</a
-              >
+              <a href="#templates" class="btn btn-secondary">View Templates</a>
             </div>
           </div>
-          <aside class="hero-note" aria-label="Scope summary">
-            <img
-              src="assets/hero-preview.png"
-              alt="Example KZN Tech Solutions page layout"
-            />
-            <p class="meta-line">What clients avoid</p>
-            <p class="spec-value">
-              Broken contact forms, unverified Google listings, locked domains,
-              and fragile one-shot page regenerations.
-            </p>
-          </aside>
+          <div>
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <span class="browser-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </span>
+                <span>sa-sme-base-template</span>
+              </div>
+              <div class="preview-sheet" aria-label="Base SME template preview">
+                <div class="preview-top">
+                  <span class="preview-brand">Brand Name</span>
+                  <span class="preview-nav"
+                    >Services &middot; Pricing &middot; Contact</span
+                  >
+                </div>
+                <div class="preview-hero">
+                  <p class="preview-kicker">
+                    Domain &amp; email owned by client
+                  </p>
+                  <p class="preview-h1">Clear structure, fast mobile pages.</p>
+                  <div class="preview-actions">
+                    <span class="preview-btn">Request quote</span>
+                    <span class="preview-link">View scope</span>
+                  </div>
+                </div>
+                <div class="preview-cols">
+                  <div class="preview-cell">
+                    <strong>SEO &amp; DNS</strong>
+                    <span>Canonicals, sitemap, backups</span>
+                  </div>
+                  <div class="preview-cell">
+                    <strong>Forms</strong>
+                    <span>Validated, no exposed keys</span>
+                  </div>
+                  <div class="preview-cell">
+                    <strong>SA Footer</strong>
+                    <span>POPIA / ECT slots</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <aside class="hero-note" aria-label="Scope summary">
+              <p class="meta-line">What clients avoid</p>
+              <p class="spec-value">
+                Broken contact forms, unverified Google listings, locked
+                domains, and fragile one-shot page regenerations.
+              </p>
+            </aside>
+          </div>
         </div>
       </section>
 
@@ -136,6 +179,13 @@
                     >Local KZN trades and national South African SMEs</span
                   >
                 </li>
+                <li>
+                  <span class="spec-label">Working approach</span>
+                  <span class="spec-value"
+                    >Direct developer communication, maintained codebases, and
+                    full client domain/file ownership</span
+                  >
+                </li>
               </ul>
             </div>
           </div>
@@ -151,10 +201,7 @@
               navigation, and UI clarity.
             </p>
           </div>
-          <div
-            class="portfolio-list"
-            style="grid-template-columns: repeat(2, minmax(0, 1fr))"
-          >
+          <div class="portfolio-list">
             <article class="portfolio-item">
               <img
                 class="shot"
@@ -187,14 +234,53 @@
         </div>
       </section>
 
-      <section id="how-we-build" class="section">
+      <section id="process" class="section">
         <div class="container">
           <div class="section-head">
             <h2>How We Build Your Website</h2>
             <p>
-              Plain terms for what happens before, during, and after launch.
+              Five-stage delivery paired with plain engineering and legal
+              guardrails.
             </p>
           </div>
+          <div class="process-list">
+            <details class="process-step" open>
+              <summary>1. Discovery</summary>
+              <p>
+                Understand your business goals, current site issues, DNS/email
+                setup, and required enquiry flow before writing code.
+              </p>
+            </details>
+            <details class="process-step">
+              <summary>2. Design &amp; Structure</summary>
+              <p>
+                Plan page hierarchy, navigation, mobile layout, and SEO hooks
+                around clear calls to action.
+              </p>
+            </details>
+            <details class="process-step">
+              <summary>3. Development</summary>
+              <p>
+                Build with semantic HTML, design tokens, validated forms, and
+                zero client-side API keys or secrets.
+              </p>
+            </details>
+            <details class="process-step">
+              <summary>4. Testing</summary>
+              <p>
+                Verify mobile and desktop layouts, contrast, keyboard focus,
+                links, metadata, and form states.
+              </p>
+            </details>
+            <details class="process-step">
+              <summary>5. Launch &amp; Handover</summary>
+              <p>
+                Publish over HTTPS with DNS backups and confirm you retain full
+                ownership of your domain, credentials, and files.
+              </p>
+            </details>
+          </div>
+
           <div class="editorial-rows">
             <div class="editorial-row">
               <h3>Domain &amp; email safety</h3>
@@ -252,6 +338,8 @@
               hosting, and legal review are billed separately.
             </p>
           </div>
+
+          <p class="pricing-group-label">Starter Website &amp; Audits</p>
           <div class="pricing-table">
             <div class="pricing-row">
               <h3>Diagnostic Audit</h3>
@@ -273,6 +361,10 @@
               </p>
               <p>Deliverable: verified live fixes and change log.</p>
             </div>
+          </div>
+
+          <p class="pricing-group-label">Business Website</p>
+          <div class="pricing-table">
             <div class="pricing-row">
               <h3>Base-Template Build</h3>
               <span class="price">R3,500 – R7,500</span>
@@ -284,6 +376,10 @@
                 Deliverable: deployed site, DNS/TLS wiring, and handover notes.
               </p>
             </div>
+          </div>
+
+          <p class="pricing-group-label">Custom Development &amp; Care</p>
+          <div class="pricing-table">
             <div class="pricing-row">
               <h3>Care Retainer</h3>
               <span class="price">R350 – R600 / mo</span>
@@ -308,59 +404,73 @@
               than blank canvases.
             </p>
           </div>
-          <div class="template-rows">
-            <div>
-              <div class="template-row">
-                <p class="meta-line">01 / Trades &amp; Hardware</p>
-                <h3>Contractors, Plumbers &amp; Suppliers</h3>
-                <p>
-                  Service-area structure, click-to-call and WhatsApp actions,
-                  and quote intake.
-                </p>
+
+          <div class="template-showcase">
+            <article class="template-block">
+              <div class="template-meta">
+                <div>
+                  <p class="meta-line">01 / Trades &amp; Hardware</p>
+                  <h3>Contractors, Plumbers &amp; Suppliers</h3>
+                  <p>
+                    Service-area structure, click-to-call and WhatsApp actions,
+                    and quote intake.
+                  </p>
+                </div>
                 <a class="text-link" href="demos/trades-hardware/"
-                  >Open trades demo</a
+                  >Open trades demo &rarr;</a
                 >
               </div>
-              <div class="template-row">
-                <p class="meta-line">02 / Hospitality &amp; Practices</p>
-                <h3>Lodges, Clinics &amp; Advisory Firms</h3>
-                <p>
-                  Calm typography, location details, booking enquiries, and
-                  service summaries.
-                </p>
+              <figure class="template-frame">
+                <img
+                  src="assets/trade-website.png"
+                  alt="Trades template preview showing hero, call to action, and service area cards"
+                />
+              </figure>
+            </article>
+
+            <article class="template-block">
+              <div class="template-meta">
+                <div>
+                  <p class="meta-line">02 / Hospitality &amp; Practices</p>
+                  <h3>Lodges, Clinics &amp; Advisory Firms</h3>
+                  <p>
+                    Calm typography, location details, booking enquiries, and
+                    service summaries.
+                  </p>
+                </div>
                 <a class="text-link" href="demos/hospitality-practice/"
-                  >Open hospitality demo</a
+                  >Open hospitality demo &rarr;</a
                 >
               </div>
-              <div class="template-row">
-                <p class="meta-line">03 / Interactive Utility</p>
-                <h3>Calculators &amp; Intake Helpers</h3>
-                <p>
-                  Browser-based estimators or checklists that narrow scope
-                  before a call.
-                </p>
+              <figure class="template-frame">
+                <img
+                  src="assets/hospitality-website.png"
+                  alt="Hospitality template preview showing dining room photography and hours grid"
+                />
+              </figure>
+            </article>
+
+            <article class="template-block">
+              <div class="template-meta">
+                <div>
+                  <p class="meta-line">03 / Interactive Utility</p>
+                  <h3>Calculators &amp; Intake Helpers</h3>
+                  <p>
+                    Browser-based estimators or checklists that narrow scope
+                    before a call.
+                  </p>
+                </div>
                 <a class="text-link" href="demos/quote-utility/"
-                  >Open utility demo</a
+                  >Open utility demo &rarr;</a
                 >
               </div>
-            </div>
-            <div class="template-aside">
-              <img
-                class="shot"
-                src="assets/trade-website.png"
-                alt="Trades template preview"
-              />
-              <img
-                class="shot"
-                src="assets/hospitality-website.png"
-                alt="Hospitality template preview"
-              />
-              <img
-                class="shot"
-                src="assets/calculator-website.png"
-                alt="Interactive utility preview"
-              />
-            </div>
+              <figure class="template-frame">
+                <img
+                  src="assets/calculator-website.png"
+                  alt="Interactive utility preview showing add-ons, sliders, and live summary"
+                />
+              </figure>
+            </article>
           </div>
         </div>
       </section>
@@ -479,6 +589,13 @@
     <script>
       const yearEl = document.getElementById("year");
       if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+      const navToggle = document.getElementById("nav-toggle");
+      document.querySelectorAll(".nav-list a").forEach((link) => {
+        link.addEventListener("click", () => {
+          if (navToggle) navToggle.checked = false;
+        });
+      });
     </script>
   </body>
 </html>

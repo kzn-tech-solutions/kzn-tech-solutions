@@ -3,13 +3,114 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Demo: hospitality-practice | KZN Tech Solutions</title>
+    <title>The Corner House — Venue &amp; Reservations | Demo Preview</title>
+    <meta
+      name="description"
+      content="Hospitality website demo template for KZN Tech Solutions. Sample data only."
+    />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <main>
-      <h1>hospitality-practice</h1>
-      <p>Placeholder demo page.</p>
-      <a href="../../index.html">Back to KZN Tech Solutions</a>
+    <div class="demo-bar">
+      <div class="container demo-bar-inner">
+        <span>Demo Preview — Sample Data</span>
+        <a href="../../index.html">&larr; Back to KZN Tech Solutions</a>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top">&#9671; The Corner House &#9671;</a>
+        <nav aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#details">Details</a></li>
+            <li><a href="#offer">What&rsquo;s on offer</a></li>
+            <li><a href="#book" class="btn btn-sm">Book a table</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="container page-main">
+      <section class="hero-card" aria-label="Venue overview">
+        <div class="hero-media">
+          <!-- Swap with a real 16:10 photo of the venue or dining room -->
+          <img
+            src="../../assets/restaurant-seating.jpg"
+            alt="Main dining room at The Corner House"
+          />
+        </div>
+
+        <div id="details" class="info-grid">
+          <div class="info-cell">
+            <h2>Location</h2>
+            <p>24 Market Street<br />Town centre</p>
+          </div>
+          <div class="info-cell">
+            <h2>Hours</h2>
+            <p>Tue&ndash;Sun<br />11 am &ndash; 10 pm</p>
+          </div>
+          <div class="info-cell">
+            <h2>Contact</h2>
+            <p>
+              <a href="tel:+27000000000">036 000 0000</a><br />
+              <a href="https://wa.me/27000000000" target="_blank" rel="noopener"
+                >WhatsApp booking</a
+              >
+            </p>
+          </div>
+        </div>
+
+        <div id="offer" class="offer-section">
+          <h2>What&rsquo;s on offer</h2>
+          <ul class="offer-list">
+            <li>
+              <span class="offer-name">Dining room</span>
+              <span class="offer-detail"
+                >Lunch &amp; dinner &middot; View menu</span
+              >
+            </li>
+            <li>
+              <span class="offer-name">Private events</span>
+              <span class="offer-detail"
+                >Up to 40 guests &middot; Set menus</span
+              >
+            </li>
+            <li>
+              <span class="offer-name">Weekend brunch</span>
+              <span class="offer-detail">Sat&ndash;Sun, 9 am &ndash; 1 pm</span>
+            </li>
+          </ul>
+        </div>
+
+        <div id="book" class="cta-block">
+          <a
+            href="https://wa.me/27000000000"
+            class="btn btn-full"
+            target="_blank"
+            rel="noopener"
+          >
+            Book a table &rarr;
+          </a>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          The Corner House &copy; <span id="year">2026</span> (Fictional demo
+          venue)
+        </p>
+        <p>
+          POPIA &amp; ECT Act footer placeholder only &mdash; not legal advice.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const yearEl = document.getElementById("year");
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+    </script>
   </body>
 </html>
