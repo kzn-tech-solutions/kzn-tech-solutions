@@ -37,6 +37,7 @@
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
 
+    <!-- [SLOT 2: SHARED HEADER & NAV] -->
     <header class="site-header">
       <div class="container nav-wrap">
         <a class="brand" href="index.html">
@@ -56,12 +57,16 @@
         ></label>
         <nav aria-label="Primary">
           <ul class="nav-list">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="portfolio.html">Portfolio</a></li>
-            <li><a href="process-pricing.html">Process &amp; Pricing</a></li>
-            <li><a href="templates.html">Templates</a></li>
+            <li><a href="index.html" aria-current="page">Home</a></li>
             <li><a href="levels.html">Levels</a></li>
-            <li><a href="#contact" class="btn btn-sm">Request a Quote</a></li>
+            <li><a href="templates.html">Templates</a></li>
+            <li><a href="process-pricing.html">Process &amp; Pricing</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li>
+              <a href="index.html#contact" class="btn btn-sm"
+                >Request a Quote</a
+              >
+            </li>
           </ul>
         </nav>
       </div>
@@ -70,7 +75,7 @@
     <main id="main">
       <section id="top" class="hero">
         <div class="container hero-grid">
-          <div>
+          <div class="hero-copy">
             <p class="kicker">uMnambithi / Ladysmith &amp; South Africa</p>
             <h1>Professional Websites. Built Properly. Designed to Last.</h1>
             <p class="lead">
@@ -84,7 +89,8 @@
               <a href="levels.html" class="btn btn-secondary">Compare Levels</a>
             </div>
           </div>
-          <div>
+
+          <div class="hero-visual">
             <div class="browser-frame">
               <div class="browser-bar">
                 <span class="browser-dots" aria-hidden="true">
@@ -151,8 +157,8 @@
               src="assets/founder-photo.jpg"
               alt="Developer behind KZN Tech Solutions"
             />
-            <div>
-              <p class="spec-value">
+            <div class="about-content">
+              <p class="about-summary">
                 KZN Tech Solutions is run by a developer focused on practical
                 web builds, operations tooling, and desktop utilities. Rather
                 than patching together throwaway page builders, sites start from
@@ -192,7 +198,7 @@
         </div>
       </section>
 
-      <section id="why-us" class="section">
+      <section id="why-us" class="section section-muted">
         <div class="container">
           <div class="section-head">
             <h2>Why Choose KZN Tech Solutions</h2>
@@ -204,6 +210,7 @@
 
           <div class="reasons-grid">
             <article class="reason">
+              <p class="meta-line">01 / Ownership</p>
               <h3>You keep full ownership</h3>
               <p>
                 Your domain registration, DNS records, business email setup, and
@@ -212,6 +219,7 @@
             </article>
 
             <article class="reason">
+              <p class="meta-line">02 / Architecture</p>
               <h3>Maintained code, not throwaway builders</h3>
               <p>
                 Built from clean HTML, CSS tokens, and reusable templates so
@@ -220,6 +228,7 @@
             </article>
 
             <article class="reason">
+              <p class="meta-line">03 / Compliance</p>
               <h3>SA launch hygiene</h3>
               <p>
                 Canonicals, sitemaps, Search Console verification, validated
@@ -228,6 +237,7 @@
             </article>
 
             <article class="reason">
+              <p class="meta-line">04 / Value</p>
               <h3>Two CS students, no sales bloat</h3>
               <p>
                 Direct communication and transparent ZAR pricing tailored to KZN
@@ -240,10 +250,10 @@
 
       <section id="contact" class="section">
         <div class="container contact-grid">
-          <div>
+          <div class="contact-info">
             <p class="kicker">Enquiries</p>
             <h2>Request a Quote</h2>
-            <p class="spec-value">
+            <p class="contact-lead">
               Share your current URL, target launch window, and whether you need
               an audit, repair, or new build.
             </p>
@@ -264,8 +274,16 @@
                   >Add your +27 business number before launch</span
                 >
               </li>
+              <li>
+                <span class="spec-label">Coverage</span>
+                <span class="spec-value"
+                  >uMnambithi / Ladysmith, KZN &amp; remote across South
+                  Africa</span
+                >
+              </li>
             </ul>
           </div>
+
           <form class="contact-form" action="/api/contact" method="post">
             <label
               >Name <input type="text" name="name" required autocomplete="name"
