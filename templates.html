@@ -1,26 +1,19 @@
 <!doctype html>
 <html lang="en-ZA">
   <head>
+    <!-- [SLOT 1: HEAD & SHARED TOKENS] -->
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Three Live Templates | KZN Tech Solutions</title>
+    <title>Templates &amp; Live Demos | KZN Tech Solutions</title>
     <meta
       name="description"
-      content="Explore KZN Tech Solutions live template previews for South African trades, hospitality/practices, and interactive quote utilities."
+      content="Explore sample-data demos and reusable base templates from KZN Tech Solutions: Local Trades, Hospitality &amp; Practices, and Interactive Quote Utility."
     />
     <link
       rel="canonical"
       href="https://kzntechsolutions.co.za/templates.html"
     />
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:title"
-      content="Three Live Templates | KZN Tech Solutions"
-    />
-    <meta
-      property="og:url"
-      content="https://kzntechsolutions.co.za/templates.html"
-    />
+    <link rel="icon" href="public/logo.ico" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -29,11 +22,11 @@
     />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="icon" href="public/logo.ico" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
 
+    <!-- [SLOT 2: SHARED HEADER & NAV] -->
     <header class="site-header">
       <div class="container nav-wrap">
         <a class="brand" href="index.html">
@@ -54,10 +47,10 @@
         <nav aria-label="Primary">
           <ul class="nav-list">
             <li><a href="index.html">Home</a></li>
-            <li><a href="portfolio.html">Portfolio</a></li>
-            <li><a href="process-pricing.html">Process &amp; Pricing</a></li>
-            <li><a href="templates.html" aria-current="page">Templates</a></li>
             <li><a href="levels.html">Levels</a></li>
+            <li><a href="templates.html" aria-current="page">Templates</a></li>
+            <li><a href="process-pricing.html">Process &amp; Pricing</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
             <li>
               <a href="index.html#contact" class="btn btn-sm"
                 >Request a Quote</a
@@ -69,106 +62,137 @@
     </header>
 
     <main id="main">
-      <section class="hero">
+      <!-- Intro Band -->
+      <section class="section section-muted">
         <div class="container">
-          <p class="kicker">Demo Previews &middot; Sample Data</p>
-          <h1>Three Live Templates</h1>
+          <div class="section-head">
+            <h2>Templates &amp; Demos</h2>
+            <p>
+              Demo Preview — Sample Data. Each starter demonstrates a different
+              client flow before we fork your clean base repository.
+            </p>
+          </div>
+          <p class="kicker">Reusable Foundations</p>
+          <h1>See how the structure adapts to your industry.</h1>
           <p class="lead">
-            Starting points adapted to common South African workflows rather
-            than blank canvases. Each demo runs on sample data so you can
-            inspect structure, clarity, and pacing before requesting a
-            build[cite: 8, 15, 16, 17].
+            Paid builds fork from our separate starter repositories
+            (<code>sa-sme-base-template</code>, multi-page, and showcase) rather
+            than dragging demo chrome into production.
           </p>
           <div class="actions">
-            <a href="levels.html" class="btn">Compare Levels</a>
-            <a href="index.html#contact" class="btn btn-secondary"
-              >Request a Quote</a
-            >
+            <a class="btn" href="index.html#contact">Request a Quote</a>
+            <a class="btn btn-secondary" href="levels.html">Compare Levels</a>
           </div>
         </div>
       </section>
 
-      <section id="templates" class="section">
+      <!-- Three Live Demos -->
+      <section id="demos" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Template Showcases</h2>
+            <h2>Three Live Demos</h2>
             <p>
-              Full-width captures for quick reading, with direct links to each
-              interactive demo route.
+              Click through to test layout hierarchy, actions, and client-side
+              interactions.
             </p>
           </div>
 
-          <div class="template-showcase">
-            <article class="template-block">
-              <div class="template-meta">
-                <div>
-                  <p class="meta-line">01 / Trades &amp; Hardware</p>
-                  <h3>Contractors, Plumbers &amp; Suppliers</h3>
-                  <p>
-                    Service-area structure, click-to-call and WhatsApp actions,
-                    and quote intake.
-                  </p>
-                </div>
-                <a class="text-link" href="demos/trades-hardware/"
-                  >Open trades demo &rarr;</a
-                >
-              </div>
-              <figure class="template-frame">
-                <img
-                  src="assets/trade-website.png"
-                  alt="Trades template preview showing hero, call to action, and service area cards"
-                />
-              </figure>
+          <div class="portfolio-list">
+            <article class="portfolio-item">
+              <img
+                class="shot"
+                src="assets/demo-trades.png"
+                alt="Trades and hardware demo preview"
+              />
+              <p class="meta-line">Demo Preview — Sample Data · 01</p>
+              <h3>Trades &amp; Hardware</h3>
+              <p>
+                Service-area layout for contractors, electricians, and plumbers
+                with click-to-call, WhatsApp actions, and a quote request form.
+              </p>
+              <a class="text-link" href="demos/trades-hardware/"
+                >Open Trades Demo &rarr;</a
+              >
             </article>
 
-            <article class="template-block">
-              <div class="template-meta">
-                <div>
-                  <p class="meta-line">02 / Hospitality &amp; Practices</p>
-                  <h3>Lodges, Clinics &amp; Advisory Firms</h3>
-                  <p>
-                    Calm typography, location details, booking enquiries, and
-                    service summaries.
-                  </p>
-                </div>
-                <a class="text-link" href="demos/hospitality-practice/"
-                  >Open hospitality demo &rarr;</a
-                >
-              </div>
-              <figure class="template-frame">
-                <img
-                  src="assets/hospitality-website.png"
-                  alt="Hospitality template preview showing dining room photography and hours grid"
-                />
-              </figure>
+            <article class="portfolio-item">
+              <img
+                class="shot"
+                src="assets/demo-hospitality.png"
+                alt="Hospitality and venue demo preview"
+              />
+              <p class="meta-line">Demo Preview — Sample Data · 02</p>
+              <h3>Hospitality &amp; Practices</h3>
+              <p>
+                Editorial venue and practice layout (&ldquo;The Corner
+                House&rdquo;) with location, hours, direct contact, and booking
+                links.
+              </p>
+              <a class="text-link" href="demos/hospitality-practice/"
+                >Open Hospitality Demo &rarr;</a
+              >
             </article>
 
-            <article class="template-block">
-              <div class="template-meta">
-                <div>
-                  <p class="meta-line">03 / Interactive Utility</p>
-                  <h3>Calculators &amp; Intake Helpers</h3>
-                  <p>
-                    Browser-based estimators or checklists that narrow scope
-                    before a call.
-                  </p>
-                </div>
-                <a class="text-link" href="demos/quote-utility/"
-                  >Open utility demo &rarr;</a
-                >
-              </div>
-              <figure class="template-frame">
-                <img
-                  src="assets/calculator-website.png"
-                  alt="Interactive utility preview showing add-ons, sliders, and live summary"
-                />
-              </figure>
+            <article class="portfolio-item">
+              <img
+                class="shot"
+                src="assets/demo-utility.png"
+                alt="Interactive quote utility demo preview"
+              />
+              <p class="meta-line">Demo Preview — Sample Data · 03</p>
+              <h3>Interactive Quote Utility</h3>
+              <p>
+                Browser-side ZAR estimator with checkboxes, sliders, live
+                breakdown, reset, and copyable summary—indicative pricing only.
+              </p>
+              <a class="text-link" href="demos/quote-utility/"
+                >Open Calculator Demo &rarr;</a
+              >
             </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- How Demos Differ From Base Repos -->
+      <section class="section section-muted">
+        <div class="container">
+          <div class="section-head">
+            <h2>Demo vs. Base Skeleton</h2>
+            <p>
+              Clear boundaries keep client forks free of sample data and preview
+              bars.
+            </p>
+          </div>
+
+          <div class="editorial-rows">
+            <div class="editorial-row">
+              <h3>Demo previews (<code>demos/*</code>)</h3>
+              <p>
+                Include sample identities, &ldquo;Demo Preview — Sample
+                Data&rdquo; headers, and back-links to the main site for
+                walkthroughs.
+              </p>
+            </div>
+            <div class="editorial-row">
+              <h3>Base skeletons (separate repos)</h3>
+              <p>
+                Ship with neutral tokens, SEO/canonical stubs, honeypot form
+                hooks, and draft POPIA (s.18) / ECT Act (s.43) footer slots.
+              </p>
+            </div>
+            <div class="editorial-row">
+              <h3>Custom showcase boundary</h3>
+              <p>
+                Level 3 motion/stage builds are scoped and quoted separately
+                from the R3,500–R7,500 SME base-template ladder.
+              </p>
+            </div>
           </div>
         </div>
       </section>
     </main>
 
+    <!-- [SLOT 3: SHARED LEGAL FOOTER] -->
     <footer class="site-footer">
       <div class="container footer-inner">
         <p>KZN Tech Solutions &copy; <span id="year">2026</span></p>

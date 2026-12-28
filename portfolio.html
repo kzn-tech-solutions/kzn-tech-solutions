@@ -6,21 +6,13 @@
     <title>Portfolio &amp; Story | KZN Tech Solutions</title>
     <meta
       name="description"
-      content="See KZN Tech Solutions reference builds, demo previews, and how two Computer Science students help South African SMEs avoid inflated web design pricing."
+      content="Reference builds, live template previews, and the story of two Computer Science students building practical websites for South African SMEs."
     />
     <link
       rel="canonical"
       href="https://kzntechsolutions.co.za/portfolio.html"
     />
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:title"
-      content="Portfolio &amp; Story | KZN Tech Solutions"
-    />
-    <meta
-      property="og:url"
-      content="https://kzntechsolutions.co.za/portfolio.html"
-    />
+    <link rel="icon" href="public/logo.ico" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -29,11 +21,11 @@
     />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="icon" href="public/logo.ico" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
 
+    <!-- [SLOT 2: SHARED HEADER & NAV] -->
     <header class="site-header">
       <div class="container nav-wrap">
         <a class="brand" href="index.html">
@@ -54,10 +46,10 @@
         <nav aria-label="Primary">
           <ul class="nav-list">
             <li><a href="index.html">Home</a></li>
-            <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
-            <li><a href="process-pricing.html">Process &amp; Pricing</a></li>
-            <li><a href="templates.html">Templates</a></li>
             <li><a href="levels.html">Levels</a></li>
+            <li><a href="templates.html">Templates</a></li>
+            <li><a href="process-pricing.html">Process &amp; Pricing</a></li>
+            <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
             <li>
               <a href="index.html#contact" class="btn btn-sm"
                 >Request a Quote</a
@@ -69,16 +61,22 @@
     </header>
 
     <main id="main">
-      <section class="hero">
+      <!-- Intro Band -->
+      <section class="section section-muted">
         <div class="container">
-          <p class="kicker">Portfolio &amp; Origin Story</p>
-          <h1>Two CS students rethinking small-business web pricing.</h1>
+          <div class="section-head">
+            <h2>Portfolio &amp; Origin Story</h2>
+            <p>
+              Two Computer Science students building an honest alternative to
+              inflated agency web design pricing and one-shot AI rebuilds.
+            </p>
+          </div>
+          <p class="kicker">Why KZN Tech Solutions Exists</p>
+          <h1>Practical engineering for South African SMEs.</h1>
           <p class="lead">
-            KZN Tech Solutions started with two Computer Science students who
-            kept seeing the same trap across South Africa: small businesses
-            quoted R20,000+ by agencies for basic sites, or left with broken
-            forms, messy DNS records, and unindexed pages after one-shot AI
-            rebuilds.
+            Too many local businesses are forced to choose between R20,000+
+            agency quotes for basic brochure sites or brittle AI-generated pages
+            with broken forms, messy DNS records, and no clear handover.
           </p>
           <div class="actions">
             <a href="index.html#contact" class="btn">Request a Quote</a>
@@ -89,51 +87,54 @@
         </div>
       </section>
 
+      <!-- Student Founding Story -->
       <section id="story" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Why We Built This</h2>
+            <h2>How We Work</h2>
             <p>
-              Reusable engineering foundations so honest local businesses don’t
-              pay agency overhead.
+              Reusable foundations, direct developer communication, and full
+              client ownership from day one.
             </p>
           </div>
 
           <div class="editorial-rows">
             <div class="editorial-row">
-              <h3>The problem we saw</h3>
+              <h3>Two CS students</h3>
               <p>
-                Most local trades, practices, and suppliers don’t need a bloated
-                agency retainer—they need fast pages, working enquiries, and a
-                site they can actually keep.
+                We combine software engineering habits—clean semantic markup,
+                shared CSS tokens, and disciplined QA—with transparent ZAR
+                pricing tailored to KZN and national SMEs.
               </p>
             </div>
             <div class="editorial-row">
-              <h3>Our student-led approach</h3>
+              <h3>Reusable base architecture</h3>
               <p>
-                We combine Computer Science fundamentals with maintained base
-                templates (<code>sa-sme-base-template</code>, multipage, and
-                showcase tiers) so setup is fast without sacrificing structure.
+                Instead of regenerating sites from scratch with prompts, we
+                adapt maintained starters (<code>sa-sme-base-template</code>,
+                multi-page, and showcase tiers) so layout and SEO stay intact.
               </p>
             </div>
             <div class="editorial-row">
-              <h3>Client ownership first</h3>
+              <h3>Zero lock-in handover</h3>
               <p>
-                Domains, DNS backups, email records, Search Console
-                verification, and source files stay in your hands—no lock-in.
+                Clients keep ownership of their domain registration, DNS
+                backups, email records, Search Console verification, and source
+                files.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="portfolio" class="section">
+      <!-- Reference Work & Demos -->
+      <section id="work" class="section section-muted">
         <div class="container">
           <div class="section-head">
-            <h2>Selected Work &amp; References</h2>
+            <h2>Reference Builds &amp; Previews</h2>
             <p>
-              Reference builds and live previews showing layout discipline,
-              clarity, and practical utility.
+              Benchmarks and sample-data demos showing layout clarity, local
+              actions, and interactive utility work.
             </p>
           </div>
 
@@ -141,44 +142,42 @@
             <article class="portfolio-item">
               <img
                 class="shot"
-                src="assets/iec-website.png"
+                src="assets/work-iec-website.png"
                 alt="IEC reference website layout preview"
               />
               <p class="meta-line">Reference Build</p>
               <h3>IEC Reference Website</h3>
               <p>
                 Structured information architecture, clear hierarchy, and
-                responsive readability built as a benchmark for high-clarity
-                public-facing pages.
+                readable typography used as a benchmark for public-facing pages.
               </p>
             </article>
 
             <article class="portfolio-item">
               <img
                 class="shot"
-                src="assets/iec-portal.png"
-                alt="IEC portal study layout preview"
+                src="assets/work-iec-portal.png"
+                alt="IEC portal layout study preview"
               />
               <p class="meta-line">Case Study</p>
               <h3>IEC Portal Layout Study</h3>
               <p>
-                Focused on reducing friction in multi-step navigation, form
-                clarity, and predictable states across desktop and mobile
-                viewports.
+                Focused on reducing friction in multi-step navigation, clear
+                state transitions, and predictable desktop/mobile spacing.
               </p>
             </article>
 
             <article class="portfolio-item">
               <img
                 class="shot"
-                src="assets/trade-website.png"
-                alt="Local Trades and Hardware demo preview"
+                src="assets/demo-trades.png"
+                alt="Local trades and hardware demo preview"
               />
-              <p class="meta-line">Level 01 Demo</p>
+              <p class="meta-line">Demo 01 · Sample Data</p>
               <h3>Trades &amp; Hardware</h3>
               <p>
-                Sample KZN contractor and repair layout with click-to-call,
-                WhatsApp actions, service areas, and a validated quote form.
+                Contractor and repair layout with click-to-call, WhatsApp
+                actions, local service areas, and a quote request form.
               </p>
               <a class="text-link" href="demos/trades-hardware/"
                 >Open trades demo &rarr;</a
@@ -188,14 +187,14 @@
             <article class="portfolio-item">
               <img
                 class="shot"
-                src="assets/calculator-website.png"
+                src="assets/demo-utility.png"
                 alt="Interactive quote utility demo preview"
               />
-              <p class="meta-line">Level 03 Utility</p>
+              <p class="meta-line">Demo 03 · Sample Data</p>
               <h3>Interactive Scope &amp; Quote Utility</h3>
               <p>
-                Browser-side estimating pattern demonstrating real software
-                thinking beyond static brochure pages.
+                Browser-side estimating pattern demonstrating interactive client
+                tooling beyond static brochure pages.
               </p>
               <a class="text-link" href="demos/quote-utility/"
                 >Open utility demo &rarr;</a

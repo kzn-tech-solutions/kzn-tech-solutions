@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en-ZA">
   <head>
+    <!-- [SLOT 1: HEAD & SHARED TOKENS] -->
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Process &amp; Pricing | KZN Tech Solutions</title>
@@ -12,15 +13,7 @@
       rel="canonical"
       href="https://kzntechsolutions.co.za/process-pricing.html"
     />
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:title"
-      content="Process &amp; Pricing | KZN Tech Solutions"
-    />
-    <meta
-      property="og:url"
-      content="https://kzntechsolutions.co.za/process-pricing.html"
-    />
+    <link rel="icon" href="public/logo.ico" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -29,11 +22,11 @@
     />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="icon" href="public/logo.ico" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
 
+    <!-- [SLOT 2: SHARED HEADER & NAV] -->
     <header class="site-header">
       <div class="container nav-wrap">
         <a class="brand" href="index.html">
@@ -54,14 +47,14 @@
         <nav aria-label="Primary">
           <ul class="nav-list">
             <li><a href="index.html">Home</a></li>
-            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="levels.html">Levels</a></li>
+            <li><a href="templates.html">Templates</a></li>
             <li>
               <a href="process-pricing.html" aria-current="page"
                 >Process &amp; Pricing</a
               >
             </li>
-            <li><a href="templates.html">Templates</a></li>
-            <li><a href="levels.html">Levels</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
             <li>
               <a href="index.html#contact" class="btn btn-sm"
                 >Request a Quote</a
@@ -73,28 +66,37 @@
     </header>
 
     <main id="main">
-      <section class="hero">
+      <!-- Intro Band -->
+      <section class="section section-muted">
         <div class="container">
-          <p class="kicker">How We Build &amp; Pricing</p>
-          <h1>Predictable scopes. Transparent ZAR rates.</h1>
+          <div class="section-head">
+            <h2>Process &amp; Pricing</h2>
+            <p>
+              Predictable scopes, transparent ZAR rates, and full client
+              ownership of domains, DNS, email setup, and files.
+            </p>
+          </div>
+          <p class="kicker">How We Build &amp; Price</p>
+          <h1>Clear deliverables before a line of code changes.</h1>
           <p class="lead">
-            Whether you need a quick diagnostic check, a flat-fee repair on an
-            existing site, or a base-template build from scratch, you know what
-            is included—and you keep ownership of your domain, DNS, and files.
+            Start with a low-friction diagnostic audit, a flat-fee repair on an
+            existing site, or a base-template build—without agency lock-in or
+            fragile one-shot AI rebuilds.
           </p>
           <div class="actions">
-            <a href="index.html#contact" class="btn">Request a Quote</a>
-            <a href="levels.html" class="btn btn-secondary">Compare Levels</a>
+            <a class="btn" href="index.html#contact">Request a Quote</a>
+            <a class="btn btn-secondary" href="levels.html">Compare Levels</a>
           </div>
         </div>
       </section>
 
+      <!-- 5-Step Build Process -->
       <section id="process" class="section">
         <div class="container">
           <div class="section-head">
             <h2>How We Build</h2>
             <p>
-              Five disciplined steps from DNS backup to Search Console
+              Five disciplined stages from DNS backup to Search Console
               verification.
             </p>
           </div>
@@ -104,16 +106,16 @@
               <summary>1. Scope, DNS backup &amp; ownership check</summary>
               <p>
                 We confirm registrar access, back up existing A, CNAME, MX, SPF,
-                DKIM, and TXT records, and define exact deliverables before
-                touching live routing.
+                DKIM, and TXT records, and lock in deliverables before touching
+                live routing.
               </p>
             </details>
             <details class="process-step">
               <summary>2. Reusable template &amp; content swap</summary>
               <p>
-                We start from a maintained base codebase instead of one-shot AI
-                regenerations, swapping branding, copy, and sections without
-                breaking mobile layout.
+                We build from a maintained codebase rather than regenerating
+                pages from scratch, swapping branding and copy without breaking
+                layout rhythm.
               </p>
             </details>
             <details class="process-step">
@@ -127,30 +129,29 @@
             <details class="process-step">
               <summary>4. Mobile, speed &amp; indexing QA</summary>
               <p>
-                We check small-screen spacing, image weights, SSL/HTTPS, and
-                Google Search Console verification so pages can actually be
-                indexed.
+                We review small-screen spacing, asset weights, HTTPS/SSL, and
+                Google Search Console verification so pages can be indexed.
               </p>
             </details>
             <details class="process-step">
               <summary>5. Clean handover</summary>
               <p>
-                You keep your domain registration, email setup, and source
-                files. Optional monthly care covers hosting, renewals, and small
-                edits.
+                You retain domain registration, email configuration, and source
+                files. Optional care covers renewals, backups, and minor edits.
               </p>
             </details>
           </div>
         </div>
       </section>
 
-      <section id="pricing" class="section">
+      <!-- Pricing Ladder -->
+      <section id="pricing" class="section section-muted">
         <div class="container">
           <div class="section-head">
             <h2>Pricing Ladder</h2>
             <p>
-              SME-focused options upfront. Level 3 interactive/showcase builds
-              are quoted separately after scope review.
+              SME-focused options upfront. Level 3 showcase builds are quoted
+              separately after scope review.
             </p>
           </div>
 
@@ -160,7 +161,7 @@
               <h3>Diagnostic Audit</h3>
               <span class="price">R750 – R1,500</span>
               <p>
-                Mobile bugs, broken forms, DNS/SSL/email checks, Search Console
+                Broken links, mobile bugs, DNS/SSL/email checks, Search Console
                 gaps, and POPIA/ECT Act footer checklist.
               </p>
               <p>100% credited toward a rebuild if you upgrade.</p>
@@ -172,16 +173,16 @@
                 Targeted repairs to forms, responsive spacing, speed, metadata,
                 sitemaps, and DNS/SSL cleanup.
               </p>
-              <p>Best when your current site is worth saving.</p>
+              <p>Best when your existing site is worth saving.</p>
             </div>
             <div class="pricing-row">
               <h3>Base-Template Build</h3>
               <span class="price">R3,500 – R7,500</span>
               <p>
-                Clean Level 1 SME build with your branding, launch wiring,
-                Search Console setup, and client file ownership.
+                Clean SME build with your branding, launch wiring, Search
+                Console setup, and client file ownership.
               </p>
-              <p>Multi-page (Level 2) and showcase (Level 3) scoped above.</p>
+              <p>Multi-page and Level 3 showcase tiers scoped above.</p>
             </div>
           </div>
 
@@ -204,6 +205,7 @@
       </section>
     </main>
 
+    <!-- [SLOT 3: SHARED LEGAL FOOTER] -->
     <footer class="site-footer">
       <div class="container footer-inner">
         <p>KZN Tech Solutions &copy; <span id="year">2026</span></p>
