@@ -145,59 +145,103 @@
       </section>
 
       <!-- Pricing Ladder -->
+      <!-- Pricing Ladder -->
       <section id="pricing" class="section section-muted">
         <div class="container">
           <div class="section-head">
             <h2>Pricing Ladder</h2>
             <p>
-              SME-focused options upfront. Level 3 showcase builds are quoted
-              separately after scope review.
+              SME-focused ZAR options upfront. Level 3 showcase builds are
+              quoted separately after scope and asset review[cite: 13, 16].
             </p>
           </div>
 
           <p class="pricing-group-label">Audits, Repairs &amp; Builds</p>
-          <div class="pricing-table">
-            <div class="pricing-row">
-              <h3>Diagnostic Audit</h3>
-              <span class="price">R750 – R1,500</span>
-              <p>
+          <div
+            class="pricing-matrix"
+            role="table"
+            aria-label="Audits, repairs and builds pricing"
+          >
+            <div class="pricing-matrix-head" role="row">
+              <span role="columnheader">Option</span>
+              <span role="columnheader">Guide Price</span>
+              <span role="columnheader">What’s Included</span>
+              <span role="columnheader">Best For</span>
+            </div>
+
+            <div class="pricing-matrix-row" role="row">
+              <div class="pricing-option" role="cell">
+                <h3>Diagnostic Audit</h3>
+                <span class="pricing-tag">Entry check</span>
+              </div>
+              <div class="pricing-rate" role="cell">R750 – R1,500</div>
+              <p role="cell">
                 Broken links, mobile bugs, DNS/SSL/email checks, Search Console
                 gaps, and POPIA/ECT Act footer checklist.
               </p>
-              <p>100% credited toward a rebuild if you upgrade.</p>
+              <p class="pricing-note" role="cell">
+                100% credited toward a rebuild if you upgrade.
+              </p>
             </div>
-            <div class="pricing-row">
-              <h3>Flat-Fee Fix &amp; Polish</h3>
-              <span class="price">R2,000 – R4,500</span>
-              <p>
+
+            <div class="pricing-matrix-row" role="row">
+              <div class="pricing-option" role="cell">
+                <h3>Flat-Fee Fix &amp; Polish</h3>
+                <span class="pricing-tag">Targeted repair</span>
+              </div>
+              <div class="pricing-rate" role="cell">R2,000 – R4,500</div>
+              <p role="cell">
                 Targeted repairs to forms, responsive spacing, speed, metadata,
                 sitemaps, and DNS/SSL cleanup.
               </p>
-              <p>Best when your existing site is worth saving.</p>
+              <p class="pricing-note" role="cell">
+                Existing sites that are worth saving rather than rebuilding.
+              </p>
             </div>
-            <div class="pricing-row">
-              <h3>Base-Template Build</h3>
-              <span class="price">R3,500 – R7,500</span>
-              <p>
+
+            <div class="pricing-matrix-row is-featured" role="row">
+              <div class="pricing-option" role="cell">
+                <h3>Base-Template Build</h3>
+                <span class="pricing-tag pricing-tag-accent">Most common</span>
+              </div>
+              <div class="pricing-rate" role="cell">R3,500 – R7,500</div>
+              <p role="cell">
                 Clean SME build with your branding, launch wiring, Search
                 Console setup, and client file ownership.
               </p>
-              <p>Multi-page and Level 3 showcase tiers scoped above.</p>
+              <p class="pricing-note" role="cell">
+                Level 1–2 SME launches; Level 3 showcase scoped separately[cite:
+                13, 16].
+              </p>
             </div>
           </div>
 
           <p class="pricing-group-label">Ongoing Care &amp; Guardrails</p>
-          <div class="pricing-table">
-            <div class="pricing-row">
-              <h3>Care Retainer</h3>
-              <span class="price">R350 – R600 / mo</span>
-              <p>
+          <div
+            class="pricing-matrix"
+            role="table"
+            aria-label="Ongoing care pricing"
+          >
+            <div class="pricing-matrix-head" role="row">
+              <span role="columnheader">Option</span>
+              <span role="columnheader">Guide Price</span>
+              <span role="columnheader">What’s Included</span>
+              <span role="columnheader">Exclusions</span>
+            </div>
+
+            <div class="pricing-matrix-row" role="row">
+              <div class="pricing-option" role="cell">
+                <h3>Care Retainer</h3>
+                <span class="pricing-tag">Monthly</span>
+              </div>
+              <div class="pricing-rate" role="cell">R350 – R600 / mo</div>
+              <p role="cell">
                 Hosting/renewal coordination, uptime checks, backups, and minor
                 text or image updates.
               </p>
-              <p>
-                Not included: custom backends, rebrands, bulk copywriting, or
-                legal advice.
+              <p class="pricing-note" role="cell">
+                Excludes custom backends, rebrands, bulk copywriting, or legal
+                advice.
               </p>
             </div>
           </div>

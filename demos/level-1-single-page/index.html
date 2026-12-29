@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en-ZA">
+  <head>
+    <!-- [REUSABLE SLOT 1: HEAD & TOKENS] -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Level 1 Single-Page Demo | uMnambithi Electrical &amp; Maintenance
+    </title>
+    <meta
+      name="description"
+      content="Sample-data Level 1 single-page website demo for South African SMEs, built from KZN Tech Solutions' reusable base architecture."
+    />
+    <link
+      rel="canonical"
+      href="https://kzntechsolutions.co.za/demos/level-1-single-page/"
+    />
+    <link rel="icon" href="public/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/styles/tokens.css" />
+    <link rel="stylesheet" href="src/styles/base.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Demo Preview Bar -->
+    <div class="demo-bar">
+      <div class="container demo-bar-inner">
+        <span>Demo Preview — Sample Data (Level 1: Single-Page SME)</span>
+        <a href="../../levels.html">&larr; Back to Levels</a>
+      </div>
+    </div>
+
+    <!-- [REUSABLE SLOT 2: HEADER & NAV] -->
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top"
+          >[SWAP: Midlands Spark &amp; Maintenance]</a
+        >
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+        <nav id="primary-nav" class="site-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#ownership">Ownership</a></li>
+            <li><a href="#contact" class="btn btn-sm">Request a Quote</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- [SWAP PER CLIENT] Hero -->
+      <section id="top" class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="kicker">uMnambithi / Ladysmith &amp; Surrounds</p>
+            <h1>Fast single-page clarity for local SMEs.</h1>
+            <p class="lead">
+              A focused Level 1 build with direct click-to-call and WhatsApp
+              actions, clear service rows, and a validated enquiry form—without
+              multi-page bloat.
+            </p>
+            <div class="actions">
+              <a class="btn" href="#contact">Request a Quote</a>
+              <a class="btn btn-secondary" href="#services">View Services</a>
+            </div>
+          </div>
+
+          <aside class="hero-aside" aria-label="Typical turnaround">
+            <p class="kicker">Level 1 Scope</p>
+            <p>
+              R3,500 – R5,000 guide range. Client owns domain, DNS, email, and
+              source files from day one.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- [SWAP PER CLIENT] Services -->
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Core Services</h2>
+            <p>
+              Swap these rows to match your trade, clinic, studio, or supplier
+              call-outs.
+            </p>
+          </div>
+          <div class="row-list">
+            <article class="row-item">
+              <h3>Fault &amp; Call-Out Support</h3>
+              <p>
+                Scheduled inspections, DB board checks, and clear arrival
+                windows for homes and shops.
+              </p>
+            </article>
+            <article class="row-item">
+              <h3>Preventative Maintenance</h3>
+              <p>
+                Quarterly checklists that catch wear before small faults turn
+                into downtime.
+              </p>
+            </article>
+            <article class="row-item">
+              <h3>Direct Quote Routing</h3>
+              <p>
+                Simple enquiry capture paired with phone and WhatsApp links so
+                customers can act immediately.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- [REUSABLE] Ownership & Launch Hygiene -->
+      <section id="ownership" class="section section-muted">
+        <div class="container">
+          <div class="section-head">
+            <h2>Included on Every Build</h2>
+            <p>
+              Structural defaults carried over from our reusable SME base
+              skeleton.
+            </p>
+          </div>
+          <div class="row-list">
+            <article class="row-item">
+              <h3>Domain &amp; DNS backups</h3>
+              <p>
+                Registered in the client's name with DNS records backed up prior
+                to cutover.
+              </p>
+            </article>
+            <article class="row-item">
+              <h3>Indexing &amp; legal slots</h3>
+              <p>
+                Canonical tags, sitemap/robots stubs, honeypot-guarded form, and
+                draft POPIA/ECT Act footer links.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- [REUSABLE SLOT: CONTACT] -->
+      <section id="contact" class="section">
+        <div class="container contact-grid">
+          <div>
+            <p class="kicker">Direct Enquiry</p>
+            <h2>Request a quote</h2>
+            <p class="lead">
+              Sample contact block—replace with verified business channels
+              before publishing.
+            </p>
+            <div class="contact-links">
+              <a class="text-link" href="tel:+27000000000"
+                >Call +27 (0)00 000 0000 (Sample)</a
+              >
+              <a
+                class="text-link"
+                href="https://wa.me/27000000000"
+                target="_blank"
+                rel="noopener noreferrer"
+                >WhatsApp Enquiry (Sample)</a
+              >
+              <a class="text-link" href="mailto:hello@example.co.za"
+                >hello@example.co.za</a
+              >
+            </div>
+          </div>
+
+          <form
+            id="contact-form"
+            class="contact-form"
+            data-endpoint=""
+            novalidate
+          >
+            <div class="field">
+              <label for="name">Name</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                required
+                autocomplete="name"
+              />
+            </div>
+            <div class="field">
+              <label for="email">Email or phone</label>
+              <input
+                id="email"
+                name="email"
+                type="text"
+                required
+                autocomplete="email"
+              />
+            </div>
+            <div class="field">
+              <label for="message">Project details</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <div class="hp-field" aria-hidden="true">
+              <label for="website">Website</label>
+              <input
+                id="website"
+                name="website"
+                type="text"
+                tabindex="-1"
+                autocomplete="off"
+              />
+            </div>
+            <button type="submit" class="btn">Send Request</button>
+            <div
+              id="form-status"
+              class="form-status"
+              role="status"
+              aria-live="polite"
+            ></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- [REUSABLE SLOT 3: LEGAL FOOTER] Sync with src/components/legal-footer.html -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span data-year>2026</span> Midlands Spark &amp; Maintenance
+          (Demo). Draft POPIA (s.18) &amp; ECT Act (s.43) slot — not legal
+          advice.
+        </p>
+        <div class="footer-links">
+          <a class="text-link" href="../../privacy.html"
+            >Privacy Notice (Draft)</a
+          >
+          <a class="text-link" href="../../terms.html"
+            >Terms &amp; Disclosures (Draft)</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="src/scripts/nav.js" defer></script>
+    <script src="src/scripts/form.js" defer></script>
+  </body>
+</html>

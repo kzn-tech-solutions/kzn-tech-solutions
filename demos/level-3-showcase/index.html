@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en-ZA">
+  <head>
+    <!-- [REUSABLE SLOT 1: HEAD & TOKENS] -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Level 3 Showcase Demo | uMnambithi Architectural Studio</title>
+    <meta
+      name="description"
+      content="Sample-data Level 3 showcase demo with fallback-first stage, chapter index, capability tabs, blueprint inspector, and scope enquiry form."
+    />
+    <link
+      rel="canonical"
+      href="https://kzntechsolutions.co.za/demos/level-3-showcase/"
+    />
+    <link rel="icon" href="public/favicon.ico" />
+    <link rel="stylesheet" href="src/styles/tokens.css" />
+    <link rel="stylesheet" href="src/styles/base.css" />
+    <link rel="stylesheet" href="src/styles/showcase.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <div class="demo-bar">
+      <div class="container demo-bar-inner">
+        <span
+          >Demo Preview — Sample Data (Level 3: Custom Showcase /
+          Interactive)</span
+        >
+        <a href="../../levels.html">&larr; Back to Levels</a>
+      </div>
+    </div>
+
+    <!-- [REUSABLE SLOT 2: HEADER & NAV] -->
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>[SWAP: Tugela Works Studio]</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          Menu
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#chapter-01">01 Positioning</a></li>
+            <li><a href="#chapter-02">02 Capabilities</a></li>
+            <li><a href="#chapter-03">03 Spec</a></li>
+          </ul>
+          <div class="nav-utility">
+            <span class="nav-pill" data-stage-status>Static</span>
+            <a class="btn btn-sm" href="#inquiry">Request scope</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- [REUSABLE STAGE] Static poster first; stage.js mounts canvas or ShowcaseStageAdapter -->
+      <section
+        id="top"
+        class="showcase-stage"
+        data-showcase-stage
+        data-stage-mode="fallback"
+      >
+        <img
+          class="showcase-media"
+          src="public/fallback-poster.jpg"
+          alt="Showcase stage poster"
+        />
+        <canvas class="showcase-canvas" aria-hidden="true"></canvas>
+
+        <div class="showcase-overlay">
+          <div class="container">
+            <p class="kicker">Level 3 Showcase &middot; Custom Scope</p>
+            <h1>Understated motion. Editorial clarity.</h1>
+            <p class="lead">
+              Depth-aware stage choreography, instant poster fallbacks, and
+              reusable tokens built for custom-quoted launches.
+            </p>
+            <div class="actions">
+              <a class="btn" href="#inquiry">Discuss a custom build</a>
+              <a class="btn btn-secondary" href="#chapter-02"
+                >Explore capabilities</a
+              >
+              <button
+                type="button"
+                class="stage-toggle-inline"
+                data-stage-toggle
+                aria-pressed="false"
+              >
+                Pause motion
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="chapter-index" aria-label="Chapter index">
+        <div class="container">
+          <ul class="chapter-list">
+            <li><a href="#chapter-01">01 Positioning</a></li>
+            <li><a href="#chapter-02">02 Capabilities</a></li>
+            <li><a href="#chapter-03">03 Proof &amp; Spec</a></li>
+            <li><a href="#inquiry">04 Scope Enquiry</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Chapter 01 -->
+      <section id="chapter-01" class="section">
+        <div class="container" data-reveal>
+          <div class="section-head">
+            <p class="kicker"><span class="chapter-tag">01</span>Positioning</p>
+            <h2>Built to feel alive without turning into a gimmick</h2>
+            <p class="lead">
+              Separate from the R3,500–R7,500 SME base ladder; scoped after
+              asset, motion, and QA review.
+            </p>
+          </div>
+          <div class="row-list">
+            <div class="row-item">
+              <h3>Fallback-first stage</h3>
+              <p>
+                Renders static poster and copy immediately before mounting
+                interactive layers.
+              </p>
+            </div>
+            <div class="row-item">
+              <h3>Tokenized re-skinning</h3>
+              <p>
+                Palette, borders, and timing live in <code>tokens.css</code> for
+                clean client forks.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 02 -->
+      <section id="chapter-02" class="section section-muted">
+        <div class="container" data-reveal>
+          <div class="section-head">
+            <p class="kicker">
+              <span class="chapter-tag">02</span>Capabilities
+            </p>
+            <h2>Client-swappable modules</h2>
+          </div>
+
+          <div
+            class="tab-bar"
+            role="tablist"
+            aria-label="Showcase capabilities"
+          >
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              id="tab-art"
+              aria-selected="true"
+              aria-controls="panel-art"
+            >
+              Art Direction
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              id="tab-motion"
+              aria-selected="false"
+              aria-controls="panel-motion"
+              tabindex="-1"
+            >
+              Motion &amp; Stage
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              id="tab-handoff"
+              aria-selected="false"
+              aria-controls="panel-handoff"
+              tabindex="-1"
+            >
+              Ownership &amp; QA
+            </button>
+          </div>
+
+          <div
+            class="tab-panel"
+            id="panel-art"
+            role="tabpanel"
+            aria-labelledby="tab-art"
+          >
+            <h3>Editorial hierarchy over visual noise</h3>
+            <p class="lead">
+              Warm stone grounds, 1px rules, and disciplined typography keep
+              focus on the offer.
+            </p>
+          </div>
+          <div
+            class="tab-panel"
+            id="panel-motion"
+            role="tabpanel"
+            aria-labelledby="tab-motion"
+            hidden
+          >
+            <h3>Pluggable stage adapter</h3>
+            <p class="lead">
+              Mount WebGL, Three.js, or video via
+              <code>window.ShowcaseStageAdapter</code> while keeping pause and
+              reduced-motion rules.
+            </p>
+          </div>
+          <div
+            class="tab-panel"
+            id="panel-handoff"
+            role="tabpanel"
+            aria-labelledby="tab-handoff"
+            hidden
+          >
+            <h3>Clean repo handoff</h3>
+            <p class="lead">
+              Includes SEO stubs, honeypot-guarded enquiry form, and draft
+              POPIA/ECT Act footer slots.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 03 -->
+      <section id="chapter-03" class="section">
+        <div class="container" data-reveal>
+          <div class="section-head">
+            <p class="kicker">
+              <span class="chapter-tag">03</span>Proof &amp; Spec
+            </p>
+            <h2>Interactive stage inspector</h2>
+          </div>
+
+          <div class="blueprint-grid" data-blueprint>
+            <figure class="blueprint-stage">
+              <div class="blueprint-stage-bar">
+                <span class="mono-meta" data-blueprint-badge
+                  >01 &middot; STATIC POSTER</span
+                >
+                <div class="blueprint-actions">
+                  <button
+                    type="button"
+                    class="stage-pill is-active"
+                    data-preset="frame"
+                    data-title="Reference Stage Frame"
+                    data-badge="01 &middot; STATIC POSTER"
+                    data-deliverable="Chaptered showcase + reusable tokens."
+                    data-motion="Poster-first mount + pause guard."
+                    data-pricing="Quoted separately after scope review."
+                  >
+                    01 Frame
+                  </button>
+                  <button
+                    type="button"
+                    class="stage-pill"
+                    data-preset="adapter"
+                    data-title="Pluggable Stage Adapter"
+                    data-badge="02 &middot; WEBGL / 3D HOOK"
+                    data-deliverable="ShowcaseStageAdapter mount contract."
+                    data-motion="Pointer parallax + reduced-motion off."
+                    data-pricing="Custom asset &amp; GPU QA allowance."
+                  >
+                    02 Stage
+                  </button>
+                  <button
+                    type="button"
+                    class="stage-pill"
+                    data-preset="mobile"
+                    data-title="Save-Data &amp; Mobile Pass"
+                    data-badge="03 &middot; FALLBACK SAFE"
+                    data-deliverable="1-column stack, 44px targets, no overflow."
+                    data-motion="Static poster only; zero forced loops."
+                    data-pricing="Included in base QA pass."
+                  >
+                    03 Fallback
+                  </button>
+                </div>
+              </div>
+
+              <div class="blueprint-canvas">
+                <img
+                  src="public/fallback-poster.jpg"
+                  alt="Blueprint reference preview"
+                  data-blueprint-img
+                />
+                <div class="blueprint-overlay">
+                  <h3 style="color: var(--stage-fg)" data-blueprint-title>
+                    Reference Stage Frame
+                  </h3>
+                  <span class="mono-meta">16:10 &middot; FALLBACK SAFE</span>
+                </div>
+              </div>
+            </figure>
+
+            <div class="row-list">
+              <div class="row-item">
+                <h3>Deliverable</h3>
+                <p data-spec="deliverable">
+                  Chaptered showcase + reusable tokens.
+                </p>
+              </div>
+              <div class="row-item">
+                <h3>Motion budget</h3>
+                <p data-spec="motion">Poster-first mount + pause guard.</p>
+              </div>
+              <div class="row-item">
+                <h3>Pricing model</h3>
+                <p data-spec="pricing">Quoted separately after scope review.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 04 -->
+      <section id="inquiry" class="section section-muted">
+        <div class="container" data-reveal>
+          <div class="inquiry-grid">
+            <div>
+              <p class="kicker">
+                <span class="chapter-tag">04</span>Scope Enquiry
+              </p>
+              <h2>Request a custom showcase quote</h2>
+              <p class="lead">
+                Select the modules you need to pre-fill your brief, then share
+                your target launch window.
+              </p>
+              <div class="scope-chips">
+                <button
+                  type="button"
+                  class="scope-chip"
+                  data-scope-chip="Chaptered editorial"
+                >
+                  Chaptered editorial
+                </button>
+                <button
+                  type="button"
+                  class="scope-chip"
+                  data-scope-chip="Interactive stage"
+                >
+                  Interactive stage
+                </button>
+                <button
+                  type="button"
+                  class="scope-chip"
+                  data-scope-chip="Mobile QA pass"
+                >
+                  Mobile QA pass
+                </button>
+              </div>
+            </div>
+
+            <form
+              id="contact-form"
+              class="contact-form"
+              data-endpoint=""
+              novalidate
+            >
+              <div class="field">
+                <label for="client-name">Name</label>
+                <input
+                  id="client-name"
+                  name="name"
+                  type="text"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+              <div class="field">
+                <label for="client-email">Email</label>
+                <input
+                  id="client-email"
+                  name="email"
+                  type="email"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+              <div class="field">
+                <label for="client-brief">Project brief</label>
+                <textarea
+                  id="client-brief"
+                  name="brief"
+                  rows="4"
+                  required
+                ></textarea>
+              </div>
+              <div class="hp-field" aria-hidden="true">
+                <label for="website">Website</label>
+                <input
+                  id="website"
+                  name="website"
+                  type="text"
+                  tabindex="-1"
+                  autocomplete="off"
+                />
+              </div>
+              <button type="submit" class="btn">Send scope request</button>
+              <div
+                id="form-status"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+              ></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- [REUSABLE SLOT 3: LEGAL FOOTER] -->
+    <footer id="legal-footer" class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span data-year>2026</span> Tugela Works Studio (Demo). Draft
+          POPIA (s.18) &amp; ECT Act (s.43) slot — not legal advice.
+        </p>
+        <nav class="footer-links" aria-label="Legal and disclosures">
+          <a href="../../privacy.html">Privacy Notice (Draft)</a>
+          <a href="../../terms.html">Terms &amp; Disclosures (Draft)</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="src/scripts/nav.js" defer></script>
+    <script src="src/scripts/motion.js" defer></script>
+    <script src="src/scripts/stage.js" defer></script>
+    <script src="src/scripts/form.js" defer></script>
+  </body>
+</html>

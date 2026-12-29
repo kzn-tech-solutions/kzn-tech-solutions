@@ -1,0 +1,5 @@
+# [REUSABLE] Indexing baseline for single-page builds.
+# [SWAP PER CLIENT] Update domain before production launch.
+User-agent: *
+Allow: /
+Sitemap: https://kzntechsolutions.co.za/demos/level-1-single-page/sitemap.xml

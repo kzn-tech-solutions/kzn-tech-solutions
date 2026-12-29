@@ -1,0 +1,21 @@
+/* ==========================================================================
+   [SWAP PER CLIENT] Design Tokens — Level 2 Multi-Page Demo (Sample Data)
+   ========================================================================== */
+:root {
+  --bg: #f8f7f4;
+  --surface: #ffffff;
+  --surface-muted: #efede7;
+  --ink: #18181b;
+  --ink-muted: #52525b;
+  --accent: #0f766e;
+  --accent-hover: #115e59;
+  --btn-fg: #ffffff;
+  --border: #d4d4d8;
+  --border-strong: #18181b;
+
+  --font-sans:
+    "Manrope", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius: 4px;
+  --max: 1120px;
+  --t-fast: 150ms;
+}

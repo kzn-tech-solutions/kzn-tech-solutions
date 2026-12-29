@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Drakensberg Accounting (Demo)</title>
+    <link
+      rel="canonical"
+      href="https://kzntechsolutions.co.za/demos/level-2-multipage/contact.html"
+    />
+    <link rel="icon" href="public/favicon.ico" />
+    <link rel="stylesheet" href="src/styles/tokens.css" />
+    <link rel="stylesheet" href="src/styles/base.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div class="demo-bar">
+      <div class="container demo-bar-inner">
+        <span
+          >Demo Preview — Sample Data (Level 2: Multi-Page Professional)</span
+        >
+        <a href="../../levels.html">&larr; Back to Levels</a>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">[SWAP: Drakensberg Accounting]</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <a class="btn btn-sm" href="contact.html">Get a quote</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="section">
+      <div class="container">
+        <p class="kicker">Direct Enquiry</p>
+        <h1>Request a quote</h1>
+        <p class="lead">
+          Sample contact route with honeypot protection and configurable
+          endpoint hook.
+        </p>
+        <div class="contact-layout">
+          <div class="editorial-rows" style="margin-top: 0">
+            <div class="editorial-row" style="grid-template-columns: 1fr">
+              <h3>Sample Channels</h3>
+              <p>hello@example.co.za &middot; +27 (0)00 000 0000</p>
+            </div>
+            <div class="editorial-row" style="grid-template-columns: 1fr">
+              <h3>Response Window</h3>
+              <p>Within one business day during SAST office hours.</p>
+            </div>
+          </div>
+          <form
+            id="contact-form"
+            class="contact-form"
+            data-endpoint=""
+            novalidate
+          >
+            <label
+              >Name <input name="name" type="text" required autocomplete="name"
+            /></label>
+            <label
+              >Email or Phone
+              <input name="contact" type="text" required autocomplete="email"
+            /></label>
+            <label class="honeypot"
+              >Website
+              <input
+                name="website"
+                type="text"
+                tabindex="-1"
+                autocomplete="off"
+            /></label>
+            <label
+              >Message <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button class="btn" type="submit">Send enquiry</button>
+            <p
+              id="form-status"
+              class="form-status"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </div>
+    </main>
+    <footer id="legal-footer" class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span data-year>2026</span> Drakensberg Accounting (Demo).
+          Draft POPIA (s.18) &amp; ECT Act (s.43) slot — not legal advice.
+        </p>
+        <div class="footer-links">
+          <a href="privacy.html">Privacy Notice (POPIA s.18 Draft)</a>
+          <a href="terms.html">Terms &amp; Disclosures (ECT Act s.43 Draft)</a>
+        </div>
+      </div>
+    </footer>
+    <script src="src/scripts/nav.js" defer></script>
+    <script src="src/scripts/form.js" defer></script>
+  </body>
+</html>

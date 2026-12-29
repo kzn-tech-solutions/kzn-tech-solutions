@@ -1,0 +1,5 @@
+# [REUSABLE] Indexing baseline for Level 2 multi-page builds.
+# [SWAP PER CLIENT] Update domain before production launch.
+User-agent: *
+Allow: /
+Sitemap: https://kzntechsolutions.co.za/demos/level-2-multipage/sitemap.xml

@@ -1,0 +1,37 @@
+/* ==========================================================================
+   [SWAP PER CLIENT] Design Tokens — Level 3 Showcase Demo (Sample Data)
+   ========================================================================== */
+:root {
+  --bg: #f8f7f4;
+  --surface: #ffffff;
+  --surface-muted: #efede7;
+  --stage-bg: #111615;
+  --stage-fg: #f8f7f4;
+
+  --stage-scrim-top: rgba(17, 22, 21, 0.14);
+  --stage-scrim-mid: rgba(17, 22, 21, 0.52);
+  --stage-scrim-bottom: rgba(17, 22, 21, 0.92);
+  --stage-hairline: rgba(248, 247, 244, 0.22);
+  --stage-grid: rgba(248, 247, 244, 0.14);
+
+  --ink: #18181b;
+  --ink-muted: #52525b;
+  --accent: #14532d;
+  --accent-hover: #0f3f22;
+  --accent-ink: #f8f7f4;
+  --border: #d4d4d8;
+  --border-strong: #18181b;
+
+  --font-sans:
+    "Manrope", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --max: 1160px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --header-h: 4.35rem;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms;
+  --t-med: 280ms;
+  --t-slow: 480ms;
+}

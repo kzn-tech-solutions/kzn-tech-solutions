@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- [SWAP PER CLIENT] Replace with live client domain on launch -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://kzntechsolutions.co.za/demos/level-2-multipage/</loc></url>
+  <url><loc>https://kzntechsolutions.co.za/demos/level-2-multipage/services.html</loc></url>
+  <url><loc>https://kzntechsolutions.co.za/demos/level-2-multipage/about.html</loc></url>
+  <url><loc>https://kzntechsolutions.co.za/demos/level-2-multipage/contact.html</loc></url>
+  <url><loc>https://kzntechsolutions.co.za/demos/level-2-multipage/privacy.html</loc></url>
+  <url><loc>https://kzntechsolutions.co.za/demos/level-2-multipage/terms.html</loc></url>
+</urlset>
