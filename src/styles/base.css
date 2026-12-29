@@ -1040,8 +1040,12 @@ h3 {
 .level-card-foot {
   display: grid;
   gap: 0.65rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--border);
+  margin-top: auto;
+  padding-top: 1.25rem;
+}
+
+.level-card-foot .text-link {
+  justify-self: start;
 }
 
 .level-actions .btn,
