@@ -37,11 +37,15 @@
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
 
-    <!-- [SLOT 2: SHARED HEADER & NAV] -->
     <header class="site-header">
       <div class="container nav-wrap">
         <a class="brand" href="index.html">
-          <img src="assets/logo.png" alt="KZN Tech Solutions logo" />
+          <img
+            src="assets/logo.png"
+            alt="KZN Tech Solutions logo"
+            width="32"
+            height="32"
+          />
           <span>KZN Tech Solutions</span>
         </a>
         <input
@@ -154,14 +158,15 @@
             <img
               class="photo"
               src="assets/founder-photo.jpg"
-              alt="Developer behind KZN Tech Solutions"
+              alt="Founders behind KZN Tech Solutions"
             />
             <div class="about-content">
               <p class="about-summary">
-                KZN Tech Solutions is run by a developer focused on practical
-                web builds, operations tooling, and desktop utilities. Rather
-                than patching together throwaway page builders, sites start from
-                a maintained codebase that stays legible months later.
+                KZN Tech Solutions is run by two Computer Science students
+                focused on practical web builds, operations tooling, and desktop
+                utilities. Rather than patching together throwaway page
+                builders, sites start from a maintained codebase that stays
+                legible months later.
               </p>
               <ul class="spec-list">
                 <li>
@@ -300,7 +305,11 @@
             /></label>
             <label
               >Current website
-              <input type="url" name="website" placeholder="https://"
+              <input
+                type="url"
+                name="website"
+                placeholder="https://"
+                autocomplete="url"
             /></label>
             <label
               >Project details
