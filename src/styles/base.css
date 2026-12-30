@@ -1,5 +1,5 @@
 ﻿/* ==========================================================================
-   1. RESET & BASE DEFAULTS
+1. RESET & BASE DEFAULTS
    ========================================================================== */
 *,
 *::before,
@@ -94,7 +94,7 @@ select {
 }
 
 /* ==========================================================================
-   2. DESKTOP HEADER & NAVIGATION
+2. DESKTOP HEADER & NAVIGATION
    ========================================================================== */
 .site-header {
   position: sticky;
@@ -220,7 +220,7 @@ select {
 }
 
 /* ==========================================================================
-   3. BUTTONS & LINKS
+3. BUTTONS & LINKS
    ========================================================================== */
 .btn {
   display: inline-flex;
@@ -283,7 +283,7 @@ select {
 }
 
 /* ==========================================================================
-   4. TYPOGRAPHY & SECTION RHYTHM
+4. TYPOGRAPHY & SECTION RHYTHM
    ========================================================================== */
 h1,
 h2,
@@ -381,7 +381,7 @@ h3 {
 }
 
 /* ==========================================================================
-   5. HERO & BROWSER FRAME PREVIEW
+5. HERO & BROWSER FRAME PREVIEW
    ========================================================================== */
 .hero {
   padding: 4rem 0 3.75rem;
@@ -583,7 +583,7 @@ h3 {
 }
 
 /* ==========================================================================
-   6. ABOUT & EXPERIENCE
+6. ABOUT & EXPERIENCE
    ========================================================================== */
 .about-layout {
   display: grid;
@@ -641,7 +641,7 @@ h3 {
 }
 
 /* ==========================================================================
-   7. SERVICES & WHY CHOOSE US
+7. SERVICES & WHY CHOOSE US
    ========================================================================== */
 .service-grid,
 .reasons-grid {
@@ -682,7 +682,7 @@ h3 {
 }
 
 /* ==========================================================================
-   8. PORTFOLIO & SCROLLABLE PREVIEW FRAMES
+8. PORTFOLIO & SCROLLABLE PREVIEW FRAMES
    ========================================================================== */
 .portfolio-list {
   display: grid;
@@ -705,6 +705,10 @@ h3 {
   border-color: var(--border-strong);
 }
 
+.portfolio-item--wide {
+  grid-column: 1 / -1;
+}
+
 .portfolio-item .shot {
   width: 100%;
   aspect-ratio: 16 / 10;
@@ -722,7 +726,7 @@ h3 {
 }
 
 .scroll-shot {
-  height: 440px;
+  height: 600px;
   overflow-y: auto;
   overflow-x: hidden;
   overscroll-behavior: contain;
@@ -735,17 +739,18 @@ h3 {
   width: 100%;
   height: auto;
   border-radius: 0;
+  filter: contrast(1.03);
 }
 
 .scroll-shot-stack {
   display: grid;
-  gap: 0.75rem;
-  padding: 0.75rem;
+  gap: 1rem;
+  padding: 1rem;
   background: var(--surface-muted);
 }
 
 .scroll-shot-stack img {
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   border-radius: var(--radius);
 }
 
@@ -754,7 +759,7 @@ h3 {
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  padding: 0.55rem 0.75rem;
+  padding: 0.65rem 0.9rem;
   border-top: 1px solid var(--border);
   background: var(--bg);
   font-size: 0.8125rem;
@@ -767,7 +772,7 @@ h3 {
 }
 
 /* ==========================================================================
-   9. EDITORIAL ROWS & PROCESS STEPS
+9. EDITORIAL ROWS & PROCESS STEPS
    ========================================================================== */
 .editorial-rows,
 .process-list {
@@ -832,7 +837,7 @@ h3 {
 }
 
 /* ==========================================================================
-   10. PRICING MATRIX
+10. PRICING MATRIX
    ========================================================================== */
 .pricing-matrix {
   background-color: var(--surface);
@@ -913,7 +918,7 @@ h3 {
 }
 
 /* ==========================================================================
-   11. TEMPLATES SHOWCASE
+11. TEMPLATES SHOWCASE
    ========================================================================== */
 .template-showcase {
   display: grid;
@@ -969,7 +974,7 @@ h3 {
 }
 
 /* ==========================================================================
-   12. LEVELS COMPARISON PAGE
+12. LEVELS COMPARISON PAGE
    ========================================================================== */
 .level-grid,
 .levels-grid {
@@ -1059,7 +1064,7 @@ h3 {
 }
 
 /* ==========================================================================
-   13. CONTACT & QUOTE FORM
+13. CONTACT & QUOTE FORM
    ========================================================================== */
 .contact-grid {
   display: grid;
@@ -1135,7 +1140,7 @@ h3 {
 }
 
 /* ==========================================================================
-   14. FOOTER & MOBILE REFINEMENT (<= 900px)
+14. FOOTER & MOBILE REFINEMENT (<= 900px)
    ========================================================================== */
 .site-footer {
   padding: 2.5rem 0;
@@ -1332,7 +1337,7 @@ h3 {
   }
 
   .scroll-shot {
-    height: 320px;
+    height: 380px;
   }
 
   .pricing-matrix-head {
