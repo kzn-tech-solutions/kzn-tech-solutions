@@ -1,4 +1,7 @@
-﻿*,
+﻿/* ==========================================================================
+   01. RESET & BASE DEFAULTS
+   ========================================================================== */
+*,
 *::before,
 *::after {
   box-sizing: border-box;
@@ -8,7 +11,16 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 5.5rem;
   -webkit-text-size-adjust: 100%;
-  overflow-x: clip;
+}
+
+main > .section:nth-of-type(odd),
+main > .hero:nth-of-type(odd) {
+  background-color: var(--bg);
+}
+
+main > .section:nth-of-type(even),
+main > .hero:nth-of-type(even) {
+  background-color: var(--surface-muted);
 }
 
 body {
@@ -17,9 +29,10 @@ body {
   color: var(--fg);
   font-family: var(--font-sans);
   font-size: 1rem;
+  font-weight: 400;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
-  overflow-x: clip;
+  box-shadow: none;
 }
 
 img,
@@ -28,6 +41,7 @@ svg {
   display: block;
   max-width: 100%;
   border-radius: var(--radius);
+  box-shadow: none;
 }
 
 a {
@@ -49,6 +63,7 @@ textarea,
 select {
   font: inherit;
   color: inherit;
+  box-shadow: none;
 }
 
 :focus-visible {
@@ -61,12 +76,12 @@ select {
   left: -9999px;
   top: 0;
   z-index: 200;
-  padding: 0.75rem 1.1rem;
-  border-radius: var(--radius);
   background: var(--fg);
   color: var(--btn-fg);
-  font-weight: 600;
+  padding: 0.75rem 1.1rem;
+  border-radius: var(--radius);
   text-decoration: none;
+  font-weight: 600;
 }
 
 .skip-link:focus {
@@ -79,7 +94,9 @@ select {
   margin-inline: auto;
 }
 
-/* Header & Navigation */
+/* ==========================================================================
+   02. DESKTOP HEADER & NAVIGATION
+   ========================================================================== */
 .site-header {
   position: sticky;
   top: 0;
@@ -100,12 +117,12 @@ select {
   display: inline-flex;
   align-items: center;
   gap: 0.7rem;
+  text-decoration: none;
   color: var(--fg);
-  font-size: 1rem;
   font-weight: 600;
+  font-size: 1rem;
   letter-spacing: -0.015em;
   line-height: 1;
-  text-decoration: none;
   white-space: nowrap;
   flex-shrink: 0;
 }
@@ -113,6 +130,7 @@ select {
 .brand img {
   width: 32px;
   height: 32px;
+  border-radius: var(--radius);
   object-fit: cover;
   border: 1px solid var(--border);
   background-color: var(--bg);
@@ -143,9 +161,9 @@ select {
   display: flex;
   align-items: center;
   gap: 1.5rem;
+  list-style: none;
   margin: 0;
   padding: 0;
-  list-style: none;
 }
 
 .nav-list li {
@@ -160,10 +178,10 @@ select {
   align-items: center;
   min-height: 2.25rem;
   padding: 0.25rem 0;
+  text-decoration: none;
   color: var(--fg-muted);
   font-size: 0.9375rem;
   font-weight: 500;
-  text-decoration: none;
   white-space: nowrap;
   transition: color var(--t-fast) var(--ease);
 }
@@ -182,17 +200,20 @@ select {
 }
 
 .nav-list a:not(.btn):hover,
-.nav-list a:not(.btn):focus-visible,
-.nav-list a:not(.btn)[aria-current="page"] {
+.nav-list a:not(.btn):focus-visible {
   color: var(--fg);
 }
 
+.nav-list a:not(.btn):hover::after,
+.nav-list a:not(.btn):focus-visible::after {
+  transform: scaleX(1);
+}
+
 .nav-list a:not(.btn)[aria-current="page"] {
+  color: var(--fg);
   font-weight: 600;
 }
 
-.nav-list a:not(.btn):hover::after,
-.nav-list a:not(.btn):focus-visible::after,
 .nav-list a:not(.btn)[aria-current="page"]::after {
   transform: scaleX(1);
 }
@@ -202,7 +223,9 @@ select {
   white-space: nowrap;
 }
 
-/* Buttons & Links */
+/* ==========================================================================
+   03. BUTTONS & LINKS
+   ========================================================================== */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -210,14 +233,15 @@ select {
   gap: 0.5rem;
   min-height: 44px;
   padding: 0.72rem 1.3rem;
-  border: 1px solid var(--accent);
   border-radius: var(--radius);
+  border: 1px solid var(--accent);
   background-color: var(--accent);
   color: var(--btn-fg);
   font-size: 0.9375rem;
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
+  box-shadow: none;
   transition:
     background-color var(--t-fast) var(--ease),
     border-color var(--t-fast) var(--ease);
@@ -233,6 +257,7 @@ select {
   min-height: 38px;
   padding: 0.48rem 0.95rem;
   font-size: 0.875rem;
+  border-radius: var(--radius);
 }
 
 .btn-secondary {
@@ -263,7 +288,9 @@ select {
   border-bottom-color: var(--accent-hover);
 }
 
-/* Typography & Section Rhythm */
+/* ==========================================================================
+   04. TYPOGRAPHY & SECTION RHYTHM
+   ========================================================================== */
 h1,
 h2,
 h3 {
@@ -274,9 +301,9 @@ h3 {
 }
 
 h1 {
-  max-width: 20ch;
   font-size: clamp(2rem, 3.6vw, 2.75rem);
   line-height: 1.15;
+  max-width: 20ch;
 }
 
 h2 {
@@ -309,62 +336,64 @@ h3 {
 
 .lead {
   margin: 0.95rem 0 0;
-  max-width: 58ch;
   color: var(--fg-muted);
   font-size: 1.0625rem;
   line-height: 1.7;
-}
-
-main > .section:nth-of-type(odd),
-main > .hero:nth-of-type(odd) {
-  background-color: var(--bg);
-}
-
-main > .section:nth-of-type(even),
-main > .hero:nth-of-type(even) {
-  background-color: var(--surface-muted);
-}
-
-.section,
-.hero {
-  border-bottom: 1px solid var(--border);
+  max-width: 58ch;
 }
 
 .section {
   padding: 4.25rem 0;
+  border-bottom: 1px solid var(--border);
+  background-color: var(--bg);
 }
 
-.hero {
-  padding: 4rem 0 3.75rem;
+.section-muted {
+  background-color: var(--surface-muted);
 }
 
-.section-head,
-.page-head {
+.section-head {
   display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr);
   gap: 0.75rem 2.5rem;
   align-items: end;
   padding-top: 1rem;
   border-top: 1px solid var(--border-strong);
-}
-
-.section-head {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr);
   margin-bottom: 2rem;
 }
 
-.page-head {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
-}
-
-.section-head p,
-.page-head p {
+.section-head p {
   margin: 0;
-  max-width: 58ch;
   color: var(--fg-muted);
   line-height: 1.65;
+  max-width: 58ch;
 }
 
-/* Hero & About */
+.page-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 1rem 2.5rem;
+  align-items: end;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-strong);
+}
+
+.page-head p {
+  margin: 0;
+  color: var(--fg-muted);
+  line-height: 1.65;
+  max-width: 58ch;
+}
+
+/* ==========================================================================
+   05. HERO
+   ========================================================================== */
+.hero {
+  padding: 4rem 0 3.75rem;
+  border-bottom: 1px solid var(--border);
+  background-color: var(--bg);
+}
+
 .hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.92fr);
@@ -392,17 +421,21 @@ main > .hero:nth-of-type(even) {
 
 .hero-note {
   padding: 0.9rem 1rem;
+  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  background-color: var(--surface);
 }
 
 .hero-note .spec-value {
-  margin-top: 0.25rem;
+  margin: 0.25rem 0 0;
+  color: var(--fg-muted);
   font-size: 0.9375rem;
   line-height: 1.6;
 }
 
+/* ==========================================================================
+   06. ABOUT & EXPERIENCE
+   ========================================================================== */
 .about-layout {
   display: grid;
   grid-template-columns: 260px minmax(0, 1fr);
@@ -417,16 +450,17 @@ main > .hero:nth-of-type(even) {
 
 .about-summary {
   margin: 0;
-  max-width: 60ch;
   color: var(--fg);
   font-size: 1.03125rem;
   line-height: 1.7;
+  max-width: 60ch;
 }
 
 .photo {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
+  border-radius: var(--radius);
   border: 1px solid var(--border);
   background-color: var(--surface);
 }
@@ -438,9 +472,9 @@ main > .hero:nth-of-type(even) {
 }
 
 .spec-list {
+  list-style: none;
   margin: 1.5rem 0 0;
   padding: 0;
-  list-style: none;
   border-top: 1px solid var(--border);
 }
 
@@ -457,54 +491,71 @@ main > .hero:nth-of-type(even) {
   color: var(--fg);
 }
 
-/* Grids, Portfolio, Editorial, Pricing, Templates, Levels */
+/* ==========================================================================
+   07. SERVICES & WHY CHOOSE US
+   ========================================================================== */
 .service-grid,
-.reasons-grid,
-.portfolio-list {
+.reasons-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.25rem;
 }
 
-.portfolio-list {
-  gap: 1.5rem;
-}
-
 .service-card,
-.reason,
-.portfolio-item,
-.template-block,
-.level-card {
+.reason {
   display: grid;
   align-content: start;
   gap: 0.45rem;
   padding: 1.5rem;
+  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  background-color: var(--surface);
+  box-shadow: none;
   transition: border-color var(--t-fast) var(--ease);
 }
 
 .service-card:hover,
-.reason:hover,
-.portfolio-item:hover,
-.template-block:hover,
-.level-card:hover {
+.reason:hover {
   border-color: var(--border-strong);
 }
 
 .service-card h3,
 .reason h3 {
+  margin: 0;
   padding-bottom: 0.45rem;
   border-bottom: 1px solid var(--border);
 }
 
 .service-card p,
-.reason p,
-.portfolio-item p {
+.reason p {
   margin: 0;
   color: var(--fg-muted);
   line-height: 1.65;
+}
+
+/* ==========================================================================
+   08. PORTFOLIO & IMAGE ZOOM FRAMES
+   ========================================================================== */
+.portfolio-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.portfolio-item {
+  display: grid;
+  gap: 0.55rem;
+  align-content: start;
+  padding: 1.5rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: none;
+  transition: border-color var(--t-fast) var(--ease);
+}
+
+.portfolio-item:hover {
+  border-color: var(--border-strong);
 }
 
 .portfolio-item .shot {
@@ -512,13 +563,10 @@ main > .hero:nth-of-type(even) {
   aspect-ratio: 16 / 10;
   object-fit: cover;
   object-position: top;
+  border-radius: var(--radius);
   border: 1px solid var(--border);
 }
-
-.portfolio-item--wide {
-  grid-column: 1 / -1;
-}
-
+/* Matched scrollable preview frames for the IEC website & portal cards */
 .scroll-shot-wrap {
   border: 1px solid var(--border-strong);
   border-radius: var(--radius);
@@ -527,7 +575,7 @@ main > .hero:nth-of-type(even) {
 }
 
 .scroll-shot {
-  height: 520px;
+  height: 440px;
   overflow-y: auto;
   overflow-x: hidden;
   overscroll-behavior: contain;
@@ -536,6 +584,7 @@ main > .hero:nth-of-type(even) {
 }
 
 .scroll-shot img {
+  display: block;
   width: 100%;
   height: auto;
   border-radius: 0;
@@ -543,18 +592,18 @@ main > .hero:nth-of-type(even) {
 
 .scroll-shot-stack {
   display: grid;
-  gap: 1rem;
-  padding: 1rem;
+  gap: 0.75rem;
+  padding: 0.75rem;
   background: var(--surface-muted);
 }
 
 .scroll-shot-stack img {
   border: 1px solid var(--border);
+  border-radius: var(--radius);
 }
 
 .scroll-shot-foot {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
@@ -564,6 +613,21 @@ main > .hero:nth-of-type(even) {
   font-size: 0.8125rem;
 }
 
+@media (max-width: 900px) {
+  .scroll-shot {
+    height: 320px;
+  }
+}
+
+.portfolio-item p {
+  margin: 0;
+  color: var(--fg-muted);
+  line-height: 1.65;
+}
+
+/* ==========================================================================
+   09. EDITORIAL ROWS & PROCESS STEPS
+   ========================================================================== */
 .editorial-rows,
 .process-list {
   border-top: 1px solid var(--border);
@@ -584,19 +648,19 @@ main > .hero:nth-of-type(even) {
 }
 
 .process-step {
-  padding: 0.9rem 0;
   border-bottom: 1px solid var(--border);
+  padding: 0.9rem 0;
 }
 
 .process-step summary {
+  list-style: none;
+  cursor: pointer;
   display: flex;
-  align-items: center;
   justify-content: space-between;
+  align-items: center;
   gap: 1rem;
   min-height: 44px;
   font-weight: 600;
-  list-style: none;
-  cursor: pointer;
   transition: color var(--t-fast) var(--ease);
 }
 
@@ -621,15 +685,18 @@ main > .hero:nth-of-type(even) {
 
 .process-step p {
   margin: 0.45rem 0 0;
-  max-width: 66ch;
   color: var(--fg-muted);
   line-height: 1.65;
+  max-width: 66ch;
 }
 
+/* ==========================================================================
+   10. PRICING MATRIX
+   ========================================================================== */
 .pricing-matrix {
+  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  background-color: var(--surface);
   overflow: hidden;
 }
 
@@ -643,19 +710,19 @@ main > .hero:nth-of-type(even) {
 }
 
 .pricing-matrix-head {
-  padding-block: 0.75rem;
-  border-bottom: 1px solid var(--border);
   background-color: var(--surface-muted);
-  color: var(--fg-muted);
+  border-bottom: 1px solid var(--border);
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  color: var(--fg-muted);
+  padding-block: 0.75rem;
 }
 
 .pricing-matrix-row {
-  padding-block: 1.2rem;
   border-bottom: 1px solid var(--border);
+  padding-block: 1.2rem;
 }
 
 .pricing-matrix-row:last-child {
@@ -675,13 +742,13 @@ main > .hero:nth-of-type(even) {
 
 .pricing-tag {
   justify-self: start;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--fg-muted);
   padding: 0.15rem 0.5rem;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background-color: var(--surface-muted);
-  color: var(--fg-muted);
-  font-size: 0.75rem;
-  font-weight: 600;
 }
 
 .pricing-tag-accent {
@@ -691,8 +758,8 @@ main > .hero:nth-of-type(even) {
 }
 
 .pricing-rate {
-  color: var(--fg);
   font-weight: 600;
+  color: var(--fg);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -704,20 +771,34 @@ main > .hero:nth-of-type(even) {
   line-height: 1.6;
 }
 
+/* ==========================================================================
+   11. TEMPLATES SHOWCASE
+   ========================================================================== */
 .template-showcase {
   display: grid;
   gap: 2.25rem;
 }
 
 .template-block {
+  padding: 1.5rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: none;
+  display: grid;
   gap: 1.25rem;
+  transition: border-color var(--t-fast) var(--ease);
+}
+
+.template-block:hover {
+  border-color: var(--border-strong);
 }
 
 .template-meta {
   display: flex;
   flex-wrap: wrap;
-  align-items: end;
   justify-content: space-between;
+  align-items: end;
   gap: 1rem 2rem;
   padding-bottom: 1rem;
   border-bottom: 1px solid var(--border);
@@ -725,27 +806,31 @@ main > .hero:nth-of-type(even) {
 
 .template-meta p {
   margin: 0.35rem 0 0;
-  max-width: 56ch;
   color: var(--fg-muted);
   line-height: 1.65;
+  max-width: 56ch;
 }
 
 .template-frame {
   margin: 0;
   padding: 0.75rem;
+  background-color: var(--surface-muted);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  background-color: var(--surface-muted);
 }
 
 .template-frame img {
   width: 100%;
   max-height: 520px;
   object-fit: contain;
-  border: 1px solid var(--border);
   background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
 }
 
+/* ==========================================================================
+   12. LEVELS COMPARISON PAGE
+   ========================================================================== */
 .level-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -757,6 +842,16 @@ main > .hero:nth-of-type(even) {
   display: flex;
   flex-direction: column;
   gap: 1rem;
+  padding: 1.5rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: none;
+  transition: border-color var(--t-fast) var(--ease);
+}
+
+.level-card:hover {
+  border-color: var(--border-strong);
 }
 
 .level-header {
@@ -768,9 +863,9 @@ main > .hero:nth-of-type(even) {
 
 .level-price {
   margin: 0.25rem 0 0;
-  color: var(--accent);
   font-size: 1.35rem;
   font-weight: 600;
+  color: var(--accent);
   font-variant-numeric: tabular-nums;
 }
 
@@ -782,20 +877,20 @@ main > .hero:nth-of-type(even) {
 }
 
 .level-list {
-  display: grid;
-  gap: 0.6rem;
-  flex: 1;
   margin: 0;
   padding: 1rem 0 0;
   border-top: 1px solid var(--border);
   list-style: none;
-  color: var(--fg);
+  display: grid;
+  gap: 0.6rem;
   font-size: 0.9rem;
+  color: var(--fg);
+  flex: 1;
 }
 
 .level-list li {
-  position: relative;
   padding-left: 1.15rem;
+  position: relative;
 }
 
 .level-list li::before {
@@ -816,7 +911,9 @@ main > .hero:nth-of-type(even) {
   width: 100%;
 }
 
-/* Contact & Footer */
+/* ==========================================================================
+   13. CONTACT & QUOTE FORM
+   ========================================================================== */
 .contact-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
@@ -831,26 +928,27 @@ main > .hero:nth-of-type(even) {
 
 .contact-lead {
   margin: 0.35rem 0 0;
-  max-width: 48ch;
   color: var(--fg-muted);
   line-height: 1.65;
+  max-width: 48ch;
 }
 
 .contact-form {
   display: grid;
   gap: 1.05rem;
   padding: 1.65rem;
+  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  background-color: var(--surface);
+  box-shadow: none;
 }
 
 .contact-form label {
   display: grid;
   gap: 0.42rem;
-  color: var(--fg);
   font-size: 0.875rem;
   font-weight: 600;
+  color: var(--fg);
 }
 
 .contact-form input,
@@ -867,6 +965,7 @@ main > .hero:nth-of-type(even) {
 
 .contact-form input {
   min-height: 44px;
+  padding: 0.68rem 0.85rem;
 }
 
 .contact-form textarea {
@@ -889,10 +988,13 @@ main > .hero:nth-of-type(even) {
   min-height: 46px;
 }
 
+/* ==========================================================================
+   14. FOOTER & MOBILE REFINEMENT (<= 900px)
+   ========================================================================== */
 .site-footer {
   padding: 2.5rem 0;
-  border-top: 1px solid var(--border);
   background-color: var(--surface-muted);
+  border-top: 1px solid var(--border);
   color: var(--fg-muted);
   font-size: 0.875rem;
 }
@@ -900,8 +1002,8 @@ main > .hero:nth-of-type(even) {
 .footer-inner {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
   justify-content: space-between;
+  align-items: center;
   gap: 0.85rem 1.75rem;
 }
 
@@ -910,6 +1012,11 @@ main > .hero:nth-of-type(even) {
 }
 
 @media (max-width: 900px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
   .container {
     width: 100%;
     padding-inline: 1.15rem;
@@ -1012,8 +1119,8 @@ main > .hero:nth-of-type(even) {
   }
 
   h1 {
-    max-width: 18ch;
     font-size: clamp(1.75rem, 7vw, 2.15rem);
+    max-width: 18ch;
   }
 
   h2 {
@@ -1021,9 +1128,9 @@ main > .hero:nth-of-type(even) {
   }
 
   .lead {
-    margin-top: 0.75rem;
     font-size: 0.96875rem;
     line-height: 1.6;
+    margin-top: 0.75rem;
   }
 
   .actions,
@@ -1062,10 +1169,6 @@ main > .hero:nth-of-type(even) {
     gap: 0.85rem;
   }
 
-  .scroll-shot {
-    height: 380px;
-  }
-
   .pricing-matrix-head {
     display: none;
   }
@@ -1077,12 +1180,15 @@ main > .hero:nth-of-type(even) {
   }
 
   .pricing-rate {
-    color: var(--accent);
     font-size: 1.05rem;
+    color: var(--accent);
   }
 
   .photo {
+    width: 100%;
+    max-width: none;
     aspect-ratio: 16 / 10;
+    object-fit: cover;
     object-position: center;
   }
 
@@ -1112,6 +1218,7 @@ main > .hero:nth-of-type(even) {
   }
 
   .reasons-grid {
+    display: grid;
     grid-template-columns: none;
     grid-auto-flow: column;
     grid-auto-columns: 82%;
@@ -1149,6 +1256,10 @@ main > .hero:nth-of-type(even) {
     padding: 1.15rem;
   }
 
+  .contact-form input {
+    min-height: 42px;
+  }
+
   .contact-form textarea {
     min-height: 92px;
   }
@@ -1172,17 +1283,5 @@ main > .hero:nth-of-type(even) {
     flex-direction: column;
     align-items: flex-start;
     gap: 0.5rem;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.01ms !important;
   }
 }
