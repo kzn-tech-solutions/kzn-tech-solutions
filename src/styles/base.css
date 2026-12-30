@@ -1,7 +1,4 @@
-﻿/* ==========================================================================
-   01. RESET & BASE DEFAULTS
-   ========================================================================== */
-*,
+﻿*,
 *::before,
 *::after {
   box-sizing: border-box;
@@ -11,16 +8,7 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 5.5rem;
   -webkit-text-size-adjust: 100%;
-}
-
-main > .section:nth-of-type(odd),
-main > .hero:nth-of-type(odd) {
-  background-color: var(--bg);
-}
-
-main > .section:nth-of-type(even),
-main > .hero:nth-of-type(even) {
-  background-color: var(--surface-muted);
+  overflow-x: clip;
 }
 
 body {
@@ -29,10 +17,9 @@ body {
   color: var(--fg);
   font-family: var(--font-sans);
   font-size: 1rem;
-  font-weight: 400;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
-  box-shadow: none;
+  overflow-x: clip;
 }
 
 img,
@@ -41,7 +28,6 @@ svg {
   display: block;
   max-width: 100%;
   border-radius: var(--radius);
-  box-shadow: none;
 }
 
 a {
@@ -63,7 +49,6 @@ textarea,
 select {
   font: inherit;
   color: inherit;
-  box-shadow: none;
 }
 
 :focus-visible {
@@ -76,12 +61,12 @@ select {
   left: -9999px;
   top: 0;
   z-index: 200;
-  background: var(--fg);
-  color: var(--btn-fg);
   padding: 0.75rem 1.1rem;
   border-radius: var(--radius);
-  text-decoration: none;
+  background: var(--fg);
+  color: var(--btn-fg);
   font-weight: 600;
+  text-decoration: none;
 }
 
 .skip-link:focus {
@@ -94,9 +79,7 @@ select {
   margin-inline: auto;
 }
 
-/* ==========================================================================
-   02. DESKTOP HEADER & NAVIGATION
-   ========================================================================== */
+/* Header & Navigation */
 .site-header {
   position: sticky;
   top: 0;
@@ -117,12 +100,12 @@ select {
   display: inline-flex;
   align-items: center;
   gap: 0.7rem;
-  text-decoration: none;
   color: var(--fg);
-  font-weight: 600;
   font-size: 1rem;
+  font-weight: 600;
   letter-spacing: -0.015em;
   line-height: 1;
+  text-decoration: none;
   white-space: nowrap;
   flex-shrink: 0;
 }
@@ -130,7 +113,6 @@ select {
 .brand img {
   width: 32px;
   height: 32px;
-  border-radius: var(--radius);
   object-fit: cover;
   border: 1px solid var(--border);
   background-color: var(--bg);
@@ -161,9 +143,9 @@ select {
   display: flex;
   align-items: center;
   gap: 1.5rem;
-  list-style: none;
   margin: 0;
   padding: 0;
+  list-style: none;
 }
 
 .nav-list li {
@@ -178,10 +160,10 @@ select {
   align-items: center;
   min-height: 2.25rem;
   padding: 0.25rem 0;
-  text-decoration: none;
   color: var(--fg-muted);
   font-size: 0.9375rem;
   font-weight: 500;
+  text-decoration: none;
   white-space: nowrap;
   transition: color var(--t-fast) var(--ease);
 }
@@ -200,20 +182,17 @@ select {
 }
 
 .nav-list a:not(.btn):hover,
-.nav-list a:not(.btn):focus-visible {
+.nav-list a:not(.btn):focus-visible,
+.nav-list a:not(.btn)[aria-current="page"] {
   color: var(--fg);
-}
-
-.nav-list a:not(.btn):hover::after,
-.nav-list a:not(.btn):focus-visible::after {
-  transform: scaleX(1);
 }
 
 .nav-list a:not(.btn)[aria-current="page"] {
-  color: var(--fg);
   font-weight: 600;
 }
 
+.nav-list a:not(.btn):hover::after,
+.nav-list a:not(.btn):focus-visible::after,
 .nav-list a:not(.btn)[aria-current="page"]::after {
   transform: scaleX(1);
 }
@@ -223,9 +202,7 @@ select {
   white-space: nowrap;
 }
 
-/* ==========================================================================
-   03. BUTTONS & LINKS
-   ========================================================================== */
+/* Buttons & Links */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -233,15 +210,14 @@ select {
   gap: 0.5rem;
   min-height: 44px;
   padding: 0.72rem 1.3rem;
-  border-radius: var(--radius);
   border: 1px solid var(--accent);
+  border-radius: var(--radius);
   background-color: var(--accent);
   color: var(--btn-fg);
   font-size: 0.9375rem;
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
-  box-shadow: none;
   transition:
     background-color var(--t-fast) var(--ease),
     border-color var(--t-fast) var(--ease);
@@ -257,7 +233,6 @@ select {
   min-height: 38px;
   padding: 0.48rem 0.95rem;
   font-size: 0.875rem;
-  border-radius: var(--radius);
 }
 
 .btn-secondary {
@@ -288,9 +263,7 @@ select {
   border-bottom-color: var(--accent-hover);
 }
 
-/* ==========================================================================
-   04. TYPOGRAPHY & SECTION RHYTHM
-   ========================================================================== */
+/* Typography & Section Rhythm */
 h1,
 h2,
 h3 {
@@ -301,9 +274,9 @@ h3 {
 }
 
 h1 {
+  max-width: 20ch;
   font-size: clamp(2rem, 3.6vw, 2.75rem);
   line-height: 1.15;
-  max-width: 20ch;
 }
 
 h2 {
@@ -336,64 +309,62 @@ h3 {
 
 .lead {
   margin: 0.95rem 0 0;
+  max-width: 58ch;
   color: var(--fg-muted);
   font-size: 1.0625rem;
   line-height: 1.7;
-  max-width: 58ch;
+}
+
+main > .section:nth-of-type(odd),
+main > .hero:nth-of-type(odd) {
+  background-color: var(--bg);
+}
+
+main > .section:nth-of-type(even),
+main > .hero:nth-of-type(even) {
+  background-color: var(--surface-muted);
+}
+
+.section,
+.hero {
+  border-bottom: 1px solid var(--border);
 }
 
 .section {
   padding: 4.25rem 0;
-  border-bottom: 1px solid var(--border);
-  background-color: var(--bg);
 }
 
-.section-muted {
-  background-color: var(--surface-muted);
+.hero {
+  padding: 4rem 0 3.75rem;
 }
 
-.section-head {
+.section-head,
+.page-head {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr);
   gap: 0.75rem 2.5rem;
   align-items: end;
   padding-top: 1rem;
   border-top: 1px solid var(--border-strong);
+}
+
+.section-head {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr);
   margin-bottom: 2rem;
 }
 
-.section-head p {
-  margin: 0;
-  color: var(--fg-muted);
-  line-height: 1.65;
-  max-width: 58ch;
-}
-
 .page-head {
-  display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
-  gap: 1rem 2.5rem;
-  align-items: end;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border-strong);
 }
 
+.section-head p,
 .page-head p {
   margin: 0;
+  max-width: 58ch;
   color: var(--fg-muted);
   line-height: 1.65;
-  max-width: 58ch;
 }
 
-/* ==========================================================================
-   05. HERO
-   ========================================================================== */
-.hero {
-  padding: 4rem 0 3.75rem;
-  border-bottom: 1px solid var(--border);
-  background-color: var(--bg);
-}
-
+/* Hero & About */
 .hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.92fr);
@@ -421,21 +392,17 @@ h3 {
 
 .hero-note {
   padding: 0.9rem 1rem;
-  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
+  background-color: var(--surface);
 }
 
 .hero-note .spec-value {
-  margin: 0.25rem 0 0;
-  color: var(--fg-muted);
+  margin-top: 0.25rem;
   font-size: 0.9375rem;
   line-height: 1.6;
 }
 
-/* ==========================================================================
-   06. ABOUT & EXPERIENCE
-   ========================================================================== */
 .about-layout {
   display: grid;
   grid-template-columns: 260px minmax(0, 1fr);
@@ -450,17 +417,16 @@ h3 {
 
 .about-summary {
   margin: 0;
+  max-width: 60ch;
   color: var(--fg);
   font-size: 1.03125rem;
   line-height: 1.7;
-  max-width: 60ch;
 }
 
 .photo {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  border-radius: var(--radius);
   border: 1px solid var(--border);
   background-color: var(--surface);
 }
@@ -472,9 +438,9 @@ h3 {
 }
 
 .spec-list {
-  list-style: none;
   margin: 1.5rem 0 0;
   padding: 0;
+  list-style: none;
   border-top: 1px solid var(--border);
 }
 
@@ -491,71 +457,54 @@ h3 {
   color: var(--fg);
 }
 
-/* ==========================================================================
-   07. SERVICES & WHY CHOOSE US
-   ========================================================================== */
+/* Grids, Portfolio, Editorial, Pricing, Templates, Levels */
 .service-grid,
-.reasons-grid {
+.reasons-grid,
+.portfolio-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.25rem;
 }
 
+.portfolio-list {
+  gap: 1.5rem;
+}
+
 .service-card,
-.reason {
+.reason,
+.portfolio-item,
+.template-block,
+.level-card {
   display: grid;
   align-content: start;
   gap: 0.45rem;
   padding: 1.5rem;
-  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  box-shadow: none;
+  background-color: var(--surface);
   transition: border-color var(--t-fast) var(--ease);
 }
 
 .service-card:hover,
-.reason:hover {
+.reason:hover,
+.portfolio-item:hover,
+.template-block:hover,
+.level-card:hover {
   border-color: var(--border-strong);
 }
 
 .service-card h3,
 .reason h3 {
-  margin: 0;
   padding-bottom: 0.45rem;
   border-bottom: 1px solid var(--border);
 }
 
 .service-card p,
-.reason p {
+.reason p,
+.portfolio-item p {
   margin: 0;
   color: var(--fg-muted);
   line-height: 1.65;
-}
-
-/* ==========================================================================
-   08. PORTFOLIO & IMAGE ZOOM FRAMES
-   ========================================================================== */
-.portfolio-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem;
-}
-
-.portfolio-item {
-  display: grid;
-  gap: 0.55rem;
-  align-content: start;
-  padding: 1.5rem;
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  box-shadow: none;
-  transition: border-color var(--t-fast) var(--ease);
-}
-
-.portfolio-item:hover {
-  border-color: var(--border-strong);
 }
 
 .portfolio-item .shot {
@@ -563,10 +512,13 @@ h3 {
   aspect-ratio: 16 / 10;
   object-fit: cover;
   object-position: top;
-  border-radius: var(--radius);
   border: 1px solid var(--border);
 }
-/* Matched scrollable preview frames for the IEC website & portal cards */
+
+.portfolio-item--wide {
+  grid-column: 1 / -1;
+}
+
 .scroll-shot-wrap {
   border: 1px solid var(--border-strong);
   border-radius: var(--radius);
@@ -575,7 +527,7 @@ h3 {
 }
 
 .scroll-shot {
-  height: 440px;
+  height: 520px;
   overflow-y: auto;
   overflow-x: hidden;
   overscroll-behavior: contain;
@@ -584,7 +536,6 @@ h3 {
 }
 
 .scroll-shot img {
-  display: block;
   width: 100%;
   height: auto;
   border-radius: 0;
@@ -592,18 +543,18 @@ h3 {
 
 .scroll-shot-stack {
   display: grid;
-  gap: 0.75rem;
-  padding: 0.75rem;
+  gap: 1rem;
+  padding: 1rem;
   background: var(--surface-muted);
 }
 
 .scroll-shot-stack img {
   border: 1px solid var(--border);
-  border-radius: var(--radius);
 }
 
 .scroll-shot-foot {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
@@ -613,21 +564,6 @@ h3 {
   font-size: 0.8125rem;
 }
 
-@media (max-width: 900px) {
-  .scroll-shot {
-    height: 320px;
-  }
-}
-
-.portfolio-item p {
-  margin: 0;
-  color: var(--fg-muted);
-  line-height: 1.65;
-}
-
-/* ==========================================================================
-   09. EDITORIAL ROWS & PROCESS STEPS
-   ========================================================================== */
 .editorial-rows,
 .process-list {
   border-top: 1px solid var(--border);
@@ -648,19 +584,19 @@ h3 {
 }
 
 .process-step {
-  border-bottom: 1px solid var(--border);
   padding: 0.9rem 0;
+  border-bottom: 1px solid var(--border);
 }
 
 .process-step summary {
-  list-style: none;
-  cursor: pointer;
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   gap: 1rem;
   min-height: 44px;
   font-weight: 600;
+  list-style: none;
+  cursor: pointer;
   transition: color var(--t-fast) var(--ease);
 }
 
@@ -685,18 +621,15 @@ h3 {
 
 .process-step p {
   margin: 0.45rem 0 0;
+  max-width: 66ch;
   color: var(--fg-muted);
   line-height: 1.65;
-  max-width: 66ch;
 }
 
-/* ==========================================================================
-   10. PRICING MATRIX
-   ========================================================================== */
 .pricing-matrix {
-  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
+  background-color: var(--surface);
   overflow: hidden;
 }
 
@@ -710,19 +643,19 @@ h3 {
 }
 
 .pricing-matrix-head {
-  background-color: var(--surface-muted);
+  padding-block: 0.75rem;
   border-bottom: 1px solid var(--border);
+  background-color: var(--surface-muted);
+  color: var(--fg-muted);
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--fg-muted);
-  padding-block: 0.75rem;
 }
 
 .pricing-matrix-row {
-  border-bottom: 1px solid var(--border);
   padding-block: 1.2rem;
+  border-bottom: 1px solid var(--border);
 }
 
 .pricing-matrix-row:last-child {
@@ -742,13 +675,13 @@ h3 {
 
 .pricing-tag {
   justify-self: start;
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--fg-muted);
   padding: 0.15rem 0.5rem;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background-color: var(--surface-muted);
+  color: var(--fg-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
 }
 
 .pricing-tag-accent {
@@ -758,8 +691,8 @@ h3 {
 }
 
 .pricing-rate {
-  font-weight: 600;
   color: var(--fg);
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -771,34 +704,20 @@ h3 {
   line-height: 1.6;
 }
 
-/* ==========================================================================
-   11. TEMPLATES SHOWCASE
-   ========================================================================== */
 .template-showcase {
   display: grid;
   gap: 2.25rem;
 }
 
 .template-block {
-  padding: 1.5rem;
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  box-shadow: none;
-  display: grid;
   gap: 1.25rem;
-  transition: border-color var(--t-fast) var(--ease);
-}
-
-.template-block:hover {
-  border-color: var(--border-strong);
 }
 
 .template-meta {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
   align-items: end;
+  justify-content: space-between;
   gap: 1rem 2rem;
   padding-bottom: 1rem;
   border-bottom: 1px solid var(--border);
@@ -806,31 +725,27 @@ h3 {
 
 .template-meta p {
   margin: 0.35rem 0 0;
+  max-width: 56ch;
   color: var(--fg-muted);
   line-height: 1.65;
-  max-width: 56ch;
 }
 
 .template-frame {
   margin: 0;
   padding: 0.75rem;
-  background-color: var(--surface-muted);
   border: 1px solid var(--border);
   border-radius: var(--radius);
+  background-color: var(--surface-muted);
 }
 
 .template-frame img {
   width: 100%;
   max-height: 520px;
   object-fit: contain;
-  background-color: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius);
+  background-color: var(--surface);
 }
 
-/* ==========================================================================
-   12. LEVELS COMPARISON PAGE
-   ========================================================================== */
 .level-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -842,16 +757,6 @@ h3 {
   display: flex;
   flex-direction: column;
   gap: 1rem;
-  padding: 1.5rem;
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  box-shadow: none;
-  transition: border-color var(--t-fast) var(--ease);
-}
-
-.level-card:hover {
-  border-color: var(--border-strong);
 }
 
 .level-header {
@@ -863,9 +768,9 @@ h3 {
 
 .level-price {
   margin: 0.25rem 0 0;
+  color: var(--accent);
   font-size: 1.35rem;
   font-weight: 600;
-  color: var(--accent);
   font-variant-numeric: tabular-nums;
 }
 
@@ -877,20 +782,20 @@ h3 {
 }
 
 .level-list {
+  display: grid;
+  gap: 0.6rem;
+  flex: 1;
   margin: 0;
   padding: 1rem 0 0;
   border-top: 1px solid var(--border);
   list-style: none;
-  display: grid;
-  gap: 0.6rem;
-  font-size: 0.9rem;
   color: var(--fg);
-  flex: 1;
+  font-size: 0.9rem;
 }
 
 .level-list li {
-  padding-left: 1.15rem;
   position: relative;
+  padding-left: 1.15rem;
 }
 
 .level-list li::before {
@@ -911,9 +816,7 @@ h3 {
   width: 100%;
 }
 
-/* ==========================================================================
-   13. CONTACT & QUOTE FORM
-   ========================================================================== */
+/* Contact & Footer */
 .contact-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
@@ -928,27 +831,26 @@ h3 {
 
 .contact-lead {
   margin: 0.35rem 0 0;
+  max-width: 48ch;
   color: var(--fg-muted);
   line-height: 1.65;
-  max-width: 48ch;
 }
 
 .contact-form {
   display: grid;
   gap: 1.05rem;
   padding: 1.65rem;
-  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  box-shadow: none;
+  background-color: var(--surface);
 }
 
 .contact-form label {
   display: grid;
   gap: 0.42rem;
+  color: var(--fg);
   font-size: 0.875rem;
   font-weight: 600;
-  color: var(--fg);
 }
 
 .contact-form input,
@@ -965,7 +867,6 @@ h3 {
 
 .contact-form input {
   min-height: 44px;
-  padding: 0.68rem 0.85rem;
 }
 
 .contact-form textarea {
@@ -988,13 +889,10 @@ h3 {
   min-height: 46px;
 }
 
-/* ==========================================================================
-   14. FOOTER & MOBILE REFINEMENT (<= 900px)
-   ========================================================================== */
 .site-footer {
   padding: 2.5rem 0;
-  background-color: var(--surface-muted);
   border-top: 1px solid var(--border);
+  background-color: var(--surface-muted);
   color: var(--fg-muted);
   font-size: 0.875rem;
 }
@@ -1002,8 +900,8 @@ h3 {
 .footer-inner {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   gap: 0.85rem 1.75rem;
 }
 
@@ -1012,11 +910,6 @@ h3 {
 }
 
 @media (max-width: 900px) {
-  html,
-  body {
-    overflow-x: hidden;
-  }
-
   .container {
     width: 100%;
     padding-inline: 1.15rem;
@@ -1119,8 +1012,8 @@ h3 {
   }
 
   h1 {
-    font-size: clamp(1.75rem, 7vw, 2.15rem);
     max-width: 18ch;
+    font-size: clamp(1.75rem, 7vw, 2.15rem);
   }
 
   h2 {
@@ -1128,9 +1021,9 @@ h3 {
   }
 
   .lead {
+    margin-top: 0.75rem;
     font-size: 0.96875rem;
     line-height: 1.6;
-    margin-top: 0.75rem;
   }
 
   .actions,
@@ -1169,6 +1062,10 @@ h3 {
     gap: 0.85rem;
   }
 
+  .scroll-shot {
+    height: 380px;
+  }
+
   .pricing-matrix-head {
     display: none;
   }
@@ -1180,15 +1077,12 @@ h3 {
   }
 
   .pricing-rate {
-    font-size: 1.05rem;
     color: var(--accent);
+    font-size: 1.05rem;
   }
 
   .photo {
-    width: 100%;
-    max-width: none;
     aspect-ratio: 16 / 10;
-    object-fit: cover;
     object-position: center;
   }
 
@@ -1218,7 +1112,6 @@ h3 {
   }
 
   .reasons-grid {
-    display: grid;
     grid-template-columns: none;
     grid-auto-flow: column;
     grid-auto-columns: 82%;
@@ -1256,10 +1149,6 @@ h3 {
     padding: 1.15rem;
   }
 
-  .contact-form input {
-    min-height: 42px;
-  }
-
   .contact-form textarea {
     min-height: 92px;
   }
@@ -1283,5 +1172,17 @@ h3 {
     flex-direction: column;
     align-items: flex-start;
     gap: 0.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
   }
 }
