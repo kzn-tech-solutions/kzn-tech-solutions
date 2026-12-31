@@ -295,34 +295,61 @@
             </ul>
           </div>
 
-          <form class="contact-form" action="/api/contact" method="post">
-            <label
-              >Name <input type="text" name="name" required autocomplete="name"
-            /></label>
-            <label
-              >Business
+          <form
+            id="contact-form"
+            class="contact-form"
+            method="post"
+            data-endpoint="https://formspree.io/f/maejkpdg"
+          >
+            <div class="hp-field" aria-hidden="true">
+              <label for="hp-website">Leave this blank</label>
+              <input
+                id="hp-website"
+                name="_gotcha"
+                type="text"
+                tabindex="-1"
+                autocomplete="off"
+              />
+            </div>
+
+            <label>
+              Name
+              <input type="text" name="name" required autocomplete="name" />
+            </label>
+            <label>
+              Business
               <input
                 type="text"
                 name="business"
                 required
                 autocomplete="organization"
-            /></label>
-            <label
-              >Email or phone <input type="text" name="contact" required
-            /></label>
-            <label
-              >Current website
+              />
+            </label>
+            <label>
+              Email or phone
+              <input type="text" name="contact" required />
+            </label>
+            <label>
+              Current website
               <input
                 type="url"
                 name="website"
                 placeholder="https://"
                 autocomplete="url"
-            /></label>
-            <label
-              >Project details
+              />
+            </label>
+            <label>
+              Project details
               <textarea name="message" rows="4" required></textarea>
             </label>
+
             <button type="submit" class="btn">Request a Quote</button>
+            <p
+              id="form-status"
+              class="form-status"
+              role="status"
+              aria-live="polite"
+            ></p>
           </form>
         </div>
       </section>
@@ -352,5 +379,6 @@
         });
       });
     </script>
+    <script src="src/scripts/form.js" defer></script>
   </body>
 </html>

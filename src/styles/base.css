@@ -1138,9 +1138,31 @@ h3 {
   margin-top: 0.25rem;
   min-height: 46px;
 }
-
 /* ==========================================================================
-14. FOOTER & MOBILE REFINEMENT (<= 900px)
+14. FORM & HP FIELD
+   ========================================================================== */
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form-status {
+  display: none;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  background: var(--surface-muted);
+  font-size: 0.9375rem;
+}
+
+.form-status.is-visible {
+  display: block;
+}
+/* ==========================================================================
+15. FOOTER & MOBILE REFINEMENT (<= 900px)
    ========================================================================== */
 .site-footer {
   padding: 2.5rem 0;
