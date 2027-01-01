@@ -1,35 +1,63 @@
 /* ==========================================================================
-   [SWAP PER CLIENT] Design Tokens — Level 3 Showcase Demo (Sample Data)
+   Level 3 Showcase Demo — KZN Tech Solutions Palette
+   [REUSABLE] Variable names stay stable across forks.
+   [SWAP PER CLIENT] Page surfaces, ink, accent, typography & timing.
+   Full-bleed stage, process, and timeline bands use dark slate + subtle
+   teal/ivory wave accents; gold is reserved sparingly for active markers.
    ========================================================================== */
+
 :root {
-  --bg: #f8f7f4;
+  /* 1. Surfaces (KZN Tech Solutions) [SWAP PER CLIENT] */
+  --bg: #f3f0e8;
   --surface: #ffffff;
-  --surface-muted: #efede7;
-  --stage-bg: #111615;
-  --stage-fg: #f8f7f4;
+  --surface-muted: #eae6dc;
+  --drawer-backdrop: rgba(18, 23, 26, 0.58);
 
-  --stage-scrim-top: rgba(17, 22, 21, 0.14);
-  --stage-scrim-mid: rgba(17, 22, 21, 0.52);
-  --stage-scrim-bottom: rgba(17, 22, 21, 0.92);
-  --stage-hairline: rgba(248, 247, 244, 0.22);
-  --stage-grid: rgba(248, 247, 244, 0.14);
+  /* 2. Dark Stage, Process & Timeline Bands [REUSABLE] */
+  --stage-bg: #12171a;
+  --stage-fg: #f3f0e8;
+  --stage-wash: rgba(8, 118, 110, 0.22);
+  --stage-wash-soft: rgba(243, 240, 232, 0.05);
+  --stage-scrim-top: rgba(18, 23, 26, 0.12);
+  --stage-scrim-mid: rgba(18, 23, 26, 0.45);
+  --stage-scrim-bottom: rgba(18, 23, 26, 0.9);
+  --stage-hairline: rgba(243, 240, 232, 0.18);
+  --stage-grid: rgba(243, 240, 232, 0.06);
 
-  --ink: #18181b;
-  --ink-muted: #52525b;
-  --accent: #14532d;
-  --accent-hover: #0f3f22;
-  --accent-ink: #f8f7f4;
-  --border: #d4d4d8;
-  --border-strong: #18181b;
+  /* 3. Ink [SWAP PER CLIENT] */
+  --ink: #17252d;
+  --ink-muted: #405665;
 
+  /* 4. Primary Action Accent (Teal) & Restrained Brass Marker [SWAP PER CLIENT] */
+  --accent: #08766e;
+  --accent-hover: #065d57;
+  --accent-gold: #c49a55;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(8, 118, 110, 0.12);
+
+  /* 5. Hairline Borders */
+  --border: #d8d2c5;
+  --border-strong: #17252d;
+
+  /* 6. Typography [SWAP PER CLIENT] */
   --font-sans:
     "Manrope", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  --max: 1160px;
+  --leading-body: 1.65;
+  --leading-tight: 1.08;
+  --tracking-tight: -0.025em;
+  --tracking-wide: 0.06em;
+
+  /* 7. Layout, Radii & Scroll State */
+  --max: 1180px;
+  --gutter: 1.5rem;
   --radius-sm: 4px;
   --radius-md: 6px;
-  --header-h: 4.35rem;
+  --radius: var(--radius-sm);
+  --header-h: 4.5rem;
+  --chapter-progress: 0;
 
+  /* 8. Restrained Motion */
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --t-fast: 160ms;
   --t-med: 280ms;
